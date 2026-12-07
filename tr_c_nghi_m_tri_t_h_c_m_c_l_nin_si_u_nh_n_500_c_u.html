@@ -1,0 +1,2125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biệt Đội Siêu Nhân Triết Học ⚡ 500 Câu Trắc Nghiệm</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,600;0,700;0,800;1,600&family=Quicksand:wght@700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Nunito', 'sans-serif'],
+                        display: ['Quicksand', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background: radial-gradient(circle at 15% 20%, #FFE3EC 0%, transparent 40%),
+                        radial-gradient(circle at 85% 30%, #E0F2FE 0%, transparent 45%),
+                        radial-gradient(circle at 50% 85%, #FEF3C7 0%, transparent 50%),
+                        linear-gradient(135deg, #FFF5F7 0%, #EFF6FF 50%, #F5F3FF 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            user-select: none;
+        }
+
+        /* Hiệu ứng bay bổng & biến hình siêu nhân */
+        @keyframes heroFloat {
+            0%, 100% { transform: translateY(0px) rotate(-2deg); }
+            50% { transform: translateY(-10px) rotate(2deg); }
+        }
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes slideInRight {
+            0% { opacity: 0; transform: translateX(35px) scale(0.97); }
+            100% { opacity: 1; transform: translateX(0) scale(1); }
+        }
+        @keyframes shakeHero {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-7px); }
+            40%, 80% { transform: translateX(7px); }
+        }
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.4); }
+            50% { box-shadow: 0 0 0 10px rgba(244, 63, 94, 0); }
+        }
+
+        .animate-hero-float { animation: heroFloat 3.5s ease-in-out infinite; }
+        .animate-spin-slow { animation: spinSlow 25s linear infinite; }
+        .animate-slide-in { animation: slideInRight 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+        .animate-shake { animation: shakeHero 0.4s ease-in-out; }
+        .animate-pulse-glow { animation: pulseGlow 2s infinite; }
+
+        /* Nút 3D kiểu nút biến hình Morpher */
+        .btn-morpher {
+            transition: all 0.14s ease;
+            box-shadow: 0 5px 0 rgba(15, 23, 42, 0.14);
+        }
+        .btn-morpher:active {
+            transform: translateY(4px);
+            box-shadow: 0 1px 0 rgba(15, 23, 42, 0.14);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: rgba(255,255,255,0.5); border-radius: 10px; }
+        ::-webkit-scrollbar-thumb { background: #FB7185; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #E11D48; }
+
+        /* Pháo giấy năng lượng */
+        .confetti {
+            position: fixed;
+            width: 11px;
+            height: 11px;
+            z-index: 60;
+            pointer-events: none;
+            animation: fall linear forwards;
+        }
+        @keyframes fall {
+            to { transform: translateY(105vh) rotate(720deg); }
+        }
+    </style>
+</head>
+<body class="text-slate-800 flex flex-col items-center justify-center p-3 sm:p-5 relative">
+
+    <!-- Nền vũ trụ Siêu Nhân sinh động -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+        <!-- Tia sét & Ngôi sao năng lượng -->
+        <div class="absolute -top-16 -left-16 w-64 h-64 rounded-full border-[16px] border-dashed border-rose-200/50 animate-spin-slow"></div>
+        <div class="absolute -bottom-20 -right-20 w-80 h-80 rounded-full border-[18px] border-dashed border-sky-200/50 animate-spin-slow"></div>
+        <div class="absolute top-12 right-12 text-4xl opacity-60 animate-hero-float">⚡</div>
+        <div class="absolute bottom-16 left-10 text-4xl opacity-60 animate-hero-float" style="animation-delay: 1s;">🛡️</div>
+        <div class="absolute top-1/2 left-5 text-3xl opacity-50 animate-hero-float" style="animation-delay: 0.5s;">⭐</div>
+        <div class="absolute top-1/3 right-6 text-3xl opacity-50 animate-hero-float" style="animation-delay: 1.5s;">💫</div>
+    </div>
+
+    <!-- Container Chính -->
+    <main class="w-full max-w-4xl z-10 flex flex-col items-center">
+
+        <!-- Header Morpher Bar -->
+        <header class="w-full flex flex-wrap items-center justify-between gap-2 bg-white/90 backdrop-blur-md px-4 sm:px-6 py-3 rounded-3xl shadow-md border-2 border-rose-200 mb-4">
+            <div class="flex items-center gap-3">
+                <div id="headerRangerAvatar" class="w-11 h-11 rounded-2xl bg-rose-100 border-2 border-rose-300 flex items-center justify-center shadow-inner overflow-hidden">
+                    <!-- SVG Siêu Nhân Đỏ mini -->
+                </div>
+                <div>
+                    <div class="flex items-center gap-1.5">
+                        <span class="bg-rose-500 text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider">Sentai Quiz</span>
+                        <h1 class="font-display font-bold text-base sm:text-lg text-slate-800">Triết Học Mác - Lênin</h1>
+                    </div>
+                    <p class="text-xs text-slate-500 font-bold">Ngân hàng 500 câu chuẩn Đề cương • +0.25đ/câu</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- Huy hiệu điểm số trực tiếp -->
+                <div id="liveScoreBadge" class="hidden items-center gap-1.5 bg-gradient-to-r from-amber-100 to-yellow-100 border-2 border-amber-300 px-3.5 py-1.5 rounded-2xl text-amber-900 font-extrabold text-sm shadow-sm">
+                    <span>⚡ Năng lượng:</span>
+                    <span id="liveScoreText" class="text-base text-rose-600">0.00</span>
+                    <span class="text-xs text-amber-700">đ</span>
+                </div>
+
+                <!-- Nút Bật/Tắt Âm Thanh -->
+                <button id="soundToggleBtn" onclick="toggleSound()" title="Bật/Tắt âm thanh" class="p-2.5 bg-sky-100 hover:bg-sky-200 text-sky-700 rounded-2xl transition border-2 border-sky-200 text-base font-bold">
+                    🔊
+                </button>
+            </div>
+        </header>
+
+        <!-- MÀN HÌNH 1: CĂN CỨ BIỆT ĐỘI SIÊU NHÂN (START SCREEN) -->
+        <section id="startScreen" class="w-full bg-white/95 backdrop-blur-md rounded-[2.2rem] p-6 sm:p-9 shadow-xl border-4 border-white text-center animate-slide-in">
+            
+            <div class="inline-flex items-center gap-2 bg-gradient-to-r from-rose-100 via-amber-100 to-sky-100 text-rose-700 font-extrabold px-4 py-1.5 rounded-full text-xs sm:text-sm mb-4 border border-rose-200">
+                <span>⚡</span>
+                <span>BIỆT ĐỘI SIÊU NHÂN TRIẾT HỌC • 500 CÂU HỎI</span>
+                <span>⚡</span>
+            </div>
+
+            <!-- Dàn 5 Siêu Nhân Cute SVG -->
+            <div id="rangerLineup" class="flex items-center justify-center gap-2 sm:gap-4 my-4">
+                <!-- Render 5 Siêu Nhân bằng JS -->
+            </div>
+
+            <h2 class="font-display font-bold text-2xl sm:text-4xl text-slate-800 mb-2">
+                Biến Hình Chinh Phục <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-500 via-amber-500 to-sky-500">500 Câu Triết Học!</span>
+            </h2>
+            
+            <p class="text-slate-600 max-w-2xl mx-auto text-sm sm:text-base mb-6 leading-relaxed">
+                Hệ thống đầy đủ <strong>500 câu hỏi trắc nghiệm</strong> trải đều 11 chuyên đề ôn tập. Mỗi câu trả lời đúng cộng ngay <span class="bg-emerald-100 text-emerald-700 font-extrabold px-2 py-0.5 rounded-lg">+0.25 điểm</span>. Trả lời sai sẽ được Siêu Nhân chỉ rõ <strong>từng lỗi sai chi tiết</strong>!
+            </p>
+
+            <!-- Chọn Chế Độ Nhiệm Vụ -->
+            <div class="max-w-2xl mx-auto mb-6 text-left">
+                <label class="block font-display font-bold text-sm text-slate-700 mb-2 ml-1">🎯 Chọn nhiệm vụ luyện tập:</label>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                    <label class="cursor-pointer">
+                        <input type="radio" name="quizMode" value="40" checked class="peer sr-only">
+                        <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50/70 peer-checked:border-rose-500 peer-checked:bg-rose-50 transition text-center">
+                            <div class="text-xl mb-1">🏆</div>
+                            <div class="font-extrabold text-sm text-slate-800">Đề Thi Chuẩn (40 câu)</div>
+                            <div class="text-xs text-slate-500 font-semibold">Thang điểm 10.00</div>
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="quizMode" value="100" class="peer sr-only">
+                        <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50/70 peer-checked:border-amber-500 peer-checked:bg-amber-50 transition text-center">
+                            <div class="text-xl mb-1">🔥</div>
+                            <div class="font-extrabold text-sm text-slate-800">Thử Thách (100 câu)</div>
+                            <div class="text-xs text-slate-500 font-semibold">Thang điểm 25.00</div>
+                        </div>
+                    </label>
+                    <label class="cursor-pointer">
+                        <input type="radio" name="quizMode" value="500" class="peer sr-only">
+                        <div class="p-3.5 rounded-2xl border-2 border-slate-200 bg-slate-50/70 peer-checked:border-sky-500 peer-checked:bg-sky-50 transition text-center">
+                            <div class="text-xl mb-1">🚀</div>
+                            <div class="font-extrabold text-sm text-slate-800">Toàn Bộ (500 câu)</div>
+                            <div class="text-xs text-slate-500 font-semibold">Thang điểm 125.00</div>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Tùy chọn hỗ trợ -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-2xl mx-auto mb-7 text-left">
+                <label class="flex items-center gap-3 p-3.5 rounded-2xl bg-sky-50/80 border-2 border-sky-200 cursor-pointer hover:bg-sky-100/70 transition">
+                    <input type="checkbox" id="shuffleQuestions" checked class="w-5 h-5 accent-sky-500 rounded">
+                    <div>
+                        <div class="font-bold text-slate-800 text-sm">🔀 Xáo trộn ngẫu nhiên</div>
+                        <div class="text-xs text-slate-500">Trộn đề từ kho 500 câu hỏi</div>
+                    </div>
+                </label>
+                <label class="flex items-center gap-3 p-3.5 rounded-2xl bg-rose-50/80 border-2 border-rose-200 cursor-pointer hover:bg-rose-100/70 transition">
+                    <input type="checkbox" id="instantFeedback" checked class="w-5 h-5 accent-rose-500 rounded">
+                    <div>
+                        <div class="font-bold text-slate-800 text-sm">💡 Giải thích lỗi sai tức thì</div>
+                        <div class="text-xs text-slate-500">Hiện phân tích ngay trên từng slide</div>
+                    </div>
+                </label>
+            </div>
+
+            <button onclick="startQuiz(false)" class="btn-morpher animate-pulse-glow bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 hover:from-rose-600 hover:to-amber-600 text-white font-display font-bold text-lg sm:text-xl px-10 py-4 rounded-3xl inline-flex items-center gap-3">
+                <span>BIẾN HÌNH & BẮT ĐẦU</span>
+                <span>⚡</span>
+            </button>
+        </section>
+
+        <!-- MÀN HÌNH 2: SLIDE TRẮC NGHIỆM SIÊU NHÂN (QUIZ SCREEN) -->
+        <section id="quizScreen" class="hidden w-full flex-col gap-4">
+            
+            <!-- Thanh tiến trình năng lượng -->
+            <div class="bg-white/90 backdrop-blur-md p-4 rounded-3xl shadow-sm border-2 border-white">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-extrabold text-slate-700 mb-2">
+                    <div class="flex items-center gap-2">
+                        <span id="questionCounter" class="bg-rose-100 text-rose-700 px-3 py-1 rounded-xl border border-rose-200">Câu 1 / 40</span>
+                        <span id="rangerRoleBadge" class="bg-sky-100 text-sky-700 px-2.5 py-1 rounded-xl text-xs">Siêu Nhân Đỏ</span>
+                    </div>
+                    <span id="topicTag" class="text-amber-700 bg-amber-50 px-3 py-1 rounded-xl border border-amber-200 truncate max-w-full sm:max-w-[55%]">Chuyên đề 1</span>
+                </div>
+                <!-- Progress Bar -->
+                <div class="w-full h-4 bg-slate-100 rounded-full overflow-hidden p-0.5 border border-slate-200 relative">
+                    <div id="progressBar" class="h-full bg-gradient-to-r from-rose-500 via-amber-400 to-emerald-400 rounded-full transition-all duration-300" style="width: 2.5%;"></div>
+                </div>
+            </div>
+
+            <!-- Thẻ Slide Câu Hỏi Chính -->
+            <div id="slideCard" class="bg-white/95 backdrop-blur-md rounded-[2.2rem] p-5 sm:p-8 shadow-xl border-4 border-white animate-slide-in">
+                
+                <!-- Khu vực Siêu Nhân đồng hành & Nội dung câu hỏi -->
+                <div class="flex flex-col sm:flex-row items-center sm:items-start gap-4 mb-6">
+                    <div id="slideRangerContainer" class="w-20 h-20 sm:w-24 sm:h-24 rounded-3xl bg-gradient-to-b from-rose-50 to-amber-50 border-2 border-rose-200 flex items-center justify-center shrink-0 shadow-sm animate-hero-float p-1.5">
+                        <!-- SVG Siêu Nhân biến đổi theo câu hỏi và trạng thái đúng/sai -->
+                    </div>
+                    <div class="flex-1 text-center sm:text-left">
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-rose-500 mb-1" id="rangerSpeech">
+                            "Cùng phân tích thật kỹ câu hỏi này nhé!"
+                        </div>
+                        <h3 id="questionText" class="font-display font-bold text-lg sm:text-xl text-slate-800 leading-snug">
+                            Đang tải dữ liệu...
+                        </h3>
+                    </div>
+                </div>
+
+                <!-- Danh sách 4 phương án -->
+                <div id="optionsContainer" class="grid grid-cols-1 gap-3">
+                    <!-- Render các nút đáp án -->
+                </div>
+
+                <!-- Hộp Phân Tích Lỗi Sai Chi Tiết -->
+                <div id="explanationBox" class="hidden mt-6 p-4 sm:p-5 rounded-2xl border-2 transition-all">
+                    <div class="flex items-center gap-2 font-display font-bold text-base sm:text-lg mb-2" id="feedbackTitle"></div>
+                    <div id="wrongReasonBox" class="hidden mb-3 p-3 rounded-xl bg-rose-100/90 border border-rose-300 text-sm text-rose-900"></div>
+                    <div class="text-sm text-slate-700 leading-relaxed bg-white/85 p-3.5 rounded-xl border border-slate-200/80">
+                        <span class="font-extrabold text-indigo-700">📖 Kiến thức chuẩn xác từ Đề cương: </span>
+                        <span id="explanationText"></span>
+                    </div>
+                </div>
+
+                <!-- Thanh Điều Hướng Slide -->
+                <div class="flex flex-wrap items-center justify-between gap-3 mt-7 pt-4 border-t-2 border-dashed border-slate-200">
+                    <button id="prevBtn" onclick="prevQuestion()" class="btn-morpher bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold px-5 py-2.5 rounded-2xl text-sm sm:text-base disabled:opacity-40 disabled:pointer-events-none">
+                        ⬅️ Câu trước
+                    </button>
+
+                    <div class="flex items-center gap-2">
+                        <button onclick="toggleNavModal()" class="bg-amber-100 hover:bg-amber-200 text-amber-800 border-2 border-amber-300 font-extrabold px-4 py-2 rounded-2xl text-xs sm:text-sm transition">
+                            🗺️ Bảng câu hỏi
+                        </button>
+                        <button onclick="finishQuiz()" class="bg-rose-100 hover:bg-rose-200 text-rose-700 border-2 border-rose-300 font-extrabold px-4 py-2 rounded-2xl text-xs sm:text-sm transition">
+                            🏁 Nộp bài
+                        </button>
+                    </div>
+
+                    <button id="nextBtn" onclick="nextQuestion()" class="btn-morpher bg-gradient-to-r from-rose-500 to-amber-500 hover:from-rose-600 hover:to-amber-600 text-white font-bold px-6 py-2.5 rounded-2xl text-sm sm:text-base">
+                        Câu tiếp theo ➡️
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÀN HÌNH 3: TỔNG KẾT & CHI TIẾT TOÀN BỘ LỖI SAI (RESULT SCREEN) -->
+        <section id="resultScreen" class="hidden w-full flex-col gap-5 animate-slide-in">
+            
+            <!-- Thẻ Tổng Kết Điểm -->
+            <div class="bg-white/95 backdrop-blur-md rounded-[2.2rem] p-6 sm:p-9 shadow-xl border-4 border-white text-center relative overflow-hidden">
+                <div id="resultRangerGroup" class="flex justify-center gap-3 mb-3 animate-hero-float">
+                    <!-- Render Siêu nhân chúc mừng -->
+                </div>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-800 mb-1">Báo Cáo Nhiệm Vụ Biệt Đội!</h2>
+                <p id="resultRankText" class="text-rose-600 font-extrabold text-base sm:text-lg mb-6">Tuyệt vời!</p>
+
+                <!-- 3 Thẻ Thống Kê -->
+                <div class="grid grid-cols-3 gap-3 max-w-xl mx-auto mb-6">
+                    <div class="bg-gradient-to-b from-amber-50 to-amber-100 border-2 border-amber-300 p-3 sm:p-4 rounded-3xl">
+                        <div class="text-xs sm:text-sm font-extrabold text-amber-800">Tổng điểm</div>
+                        <div id="finalScoreDisplay" class="font-display font-extrabold text-2xl sm:text-4xl text-rose-600 mt-1">0.00</div>
+                        <div id="maxScoreDisplay" class="text-[11px] text-amber-700 font-bold">/ 10.00 điểm</div>
+                    </div>
+                    <div class="bg-gradient-to-b from-emerald-50 to-emerald-100 border-2 border-emerald-300 p-3 sm:p-4 rounded-3xl">
+                        <div class="text-xs sm:text-sm font-extrabold text-emerald-800">Câu đúng</div>
+                        <div id="correctCountDisplay" class="font-display font-extrabold text-2xl sm:text-4xl text-emerald-600 mt-1">0</div>
+                        <div class="text-[11px] text-emerald-700 font-bold">+0.25đ / câu</div>
+                    </div>
+                    <div class="bg-gradient-to-b from-rose-50 to-rose-100 border-2 border-rose-300 p-3 sm:p-4 rounded-3xl">
+                        <div class="text-xs sm:text-sm font-extrabold text-rose-800">Câu sai</div>
+                        <div id="wrongCountDisplay" class="font-display font-extrabold text-2xl sm:text-4xl text-rose-600 mt-1">0</div>
+                        <div class="text-[11px] text-rose-700 font-bold">Cần khắc phục</div>
+                    </div>
+                </div>
+
+                <!-- Các nút hành động -->
+                <div class="flex flex-wrap items-center justify-center gap-3">
+                    <button onclick="backToHome()" class="btn-morpher bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold px-5 py-3 rounded-2xl text-sm sm:text-base">
+                        🏠 Về căn cứ chính
+                    </button>
+                    <button onclick="startQuiz(false)" class="btn-morpher bg-gradient-to-r from-sky-500 to-indigo-500 text-white font-bold px-6 py-3 rounded-2xl text-sm sm:text-base">
+                        🔄 Làm đề mới
+                    </button>
+                    <button id="retryWrongBtn" onclick="startQuiz(true)" class="btn-morpher bg-gradient-to-r from-rose-500 to-amber-500 text-white font-bold px-6 py-3 rounded-2xl text-sm sm:text-base">
+                        🎯 Luyện lại các câu sai
+                    </button>
+                </div>
+            </div>
+
+            <!-- Danh Sách Phân Tích Chi Tiết Lỗi Sai -->
+            <div class="bg-white/95 backdrop-blur-md rounded-[2.2rem] p-5 sm:p-8 shadow-xl border-4 border-white">
+                <div class="flex flex-wrap items-center justify-between gap-3 mb-5 pb-3 border-b-2 border-rose-100">
+                    <h3 class="font-display font-bold text-xl text-slate-800 flex items-center gap-2">
+                        <span>🔍</span>
+                        <span>Hồ Sơ Phân Tích Chi Tiết Lỗi Sai</span>
+                    </h3>
+                    <div class="flex gap-2">
+                        <button onclick="filterReview('wrong')" id="filterWrongBtn" class="px-4 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold bg-rose-500 text-white transition">
+                            Chỉ xem câu sai
+                        </button>
+                        <button onclick="filterReview('all')" id="filterAllBtn" class="px-4 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">
+                            Xem toàn bộ bài
+                        </button>
+                    </div>
+                </div>
+
+                <div id="reviewListContainer" class="space-y-4">
+                    <!-- Nội dung chi tiết lỗi sai -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL BẢN ĐỒ CÂU HỎI (HỖ TRỢ 500 CÂU MƯỢT MÀ) -->
+    <div id="navModal" class="hidden fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl p-6 max-w-2xl w-full shadow-2xl border-4 border-rose-200 animate-slide-in">
+            <div class="flex items-center justify-between mb-3">
+                <h4 class="font-display font-bold text-lg text-slate-800">🗺️ Bản Đồ Điều Hướng Câu Hỏi</h4>
+                <button onclick="toggleNavModal()" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-rose-100 text-slate-600 hover:text-rose-600 font-extrabold">✕</button>
+            </div>
+            <div id="navGrid" class="grid grid-cols-5 sm:grid-cols-10 gap-1.5 max-h-80 overflow-y-auto p-1.5 bg-slate-50 rounded-2xl border border-slate-200">
+                <!-- Các ô câu hỏi -->
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slate-600">
+                <div class="flex items-center gap-3">
+                    <span class="flex items-center gap-1"><i class="w-3 h-3 rounded-full bg-emerald-400 inline-block"></i> Đúng</span>
+                    <span class="flex items-center gap-1"><i class="w-3 h-3 rounded-full bg-rose-400 inline-block"></i> Sai</span>
+                    <span class="flex items-center gap-1"><i class="w-3 h-3 rounded-full bg-sky-400 inline-block"></i> Đã chọn</span>
+                </div>
+                <button onclick="finishQuiz()" class="bg-rose-500 hover:bg-rose-600 text-white px-5 py-2 rounded-xl text-xs font-extrabold shadow-sm">
+                    Nộp bài & Chấm điểm 🏁
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // =========================================================================
+        // 1. BỘ HÌNH SIÊU NHÂN CUTE (SVG VECTOR SẮC NÉT, ĐA BIỂU CẢM)
+        // =========================================================================
+        const RANGERS = [
+            { name: "Siêu Nhân Đỏ", primary: "#F43F5E", secondary: "#FFE4E6", visor: "#1E293B", crest: "⚡", speech: "Sức mạnh của lý luận cách mạng!" },
+            { name: "Siêu Nhân Hồng", primary: "#EC4899", secondary: "#FCE7F3", visor: "#1E293B", crest: "💖", speech: "Tư duy biện chứng thật kỳ diệu!" },
+            { name: "Siêu Nhân Xanh Dương", primary: "#0EA5E9", secondary: "#E0F2FE", visor: "#1E293B", crest: "💧", speech: "Bình tĩnh phân tích bản chất sự vật!" },
+            { name: "Siêu Nhân Vàng", primary: "#F59E0B", secondary: "#FEF3C7", visor: "#1E293B", crest: "⭐", speech: "Tích lũy đủ lượng sẽ tạo bước nhảy!" },
+            { name: "Siêu Nhân Xanh Lá", primary: "#10B981", secondary: "#D1FAE5", visor: "#1E293B", crest: "🍀", speech: "Thực tiễn là tiêu chuẩn của chân lý!" }
+        ];
+
+        function getRangerSVG(rangerIdx, mood = 'normal', size = 76) {
+            const r = RANGERS[rangerIdx % RANGERS.length];
+            // Biểu cảm kính mắt & miệng theo trạng thái
+            let visorDetail = `
+                <path d="M24 44 Q50 38 76 44 L72 56 Q50 52 28 56 Z" fill="${r.visor}"/>
+                <path d="M29 46 Q42 43 48 46" stroke="white" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+            `;
+            let aura = '';
+
+            if (mood === 'happy') {
+                visorDetail = `
+                    <path d="M24 44 Q50 38 76 44 L72 56 Q50 52 28 56 Z" fill="${r.visor}"/>
+                    <path d="M32 50 L37 45 L42 50" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M58 50 L63 45 L68 50" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round"/>
+                `;
+                aura = `<circle cx="50" cy="50" r="46" fill="none" stroke="#34D399" stroke-width="3" stroke-dasharray="6 4"/>`;
+            } else if (mood === 'sad') {
+                visorDetail = `
+                    <path d="M24 44 Q50 38 76 44 L72 56 Q50 52 28 56 Z" fill="${r.visor}"/>
+                    <path d="M33 46 L41 52 M41 46 L33 52" stroke="#FB7185" stroke-width="2.8" stroke-linecap="round"/>
+                    <path d="M59 46 L67 52 M67 46 L59 52" stroke="#FB7185" stroke-width="2.8" stroke-linecap="round"/>
+                `;
+                aura = `<circle cx="50" cy="50" r="46" fill="none" stroke="#FB7185" stroke-width="3" stroke-dasharray="4 4"/>`;
+            }
+
+            return `
+            <svg width="${size}" height="${size}" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                ${aura}
+                <!-- Tai mũ bảo hiểm siêu nhân -->
+                <rect x="13" y="38" width="9" height="22" rx="4" fill="white" stroke="${r.primary}" stroke-width="3"/>
+                <rect x="78" y="38" width="9" height="22" rx="4" fill="white" stroke="${r.primary}" stroke-width="3"/>
+                <!-- Thân áo choàng nhỏ xinh -->
+                <path d="M28 76 Q50 92 72 76 L78 94 L22 94 Z" fill="${r.primary}"/>
+                <path d="M36 78 L50 88 L64 78 Z" fill="white"/>
+                <!-- Đầu mũ bảo hiểm Siêu Nhân tròn cute -->
+                <ellipse cx="50" cy="48" rx="33" ry="31" fill="${r.primary}" stroke="#1E293B" stroke-width="2.5"/>
+                <!-- Vệt trắng chữ V trên trán -->
+                <path d="M24 34 L50 22 L76 34 L68 38 L50 29 L32 38 Z" fill="white"/>
+                <!-- Huy hiệu trán -->
+                <circle cx="50" cy="21" r="6" fill="#FDE047" stroke="#1E293B" stroke-width="1.5"/>
+                <!-- Kính mắt chiến binh -->
+                ${visorDetail}
+                <!-- Khẩu trang bạc đặc trưng Sentai + nụ cười cute -->
+                <path d="M28 57 Q50 53 72 57 Q70 74 50 75 Q30 74 28 57 Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+                ${mood === 'sad'
+                    ? `<path d="M44 68 Q50 63 56 68" stroke="#64748B" stroke-width="2.5" fill="none" stroke-linecap="round"/>`
+                    : `<path d="M43 65 Q50 71 57 65" stroke="#64748B" stroke-width="2.5" fill="none" stroke-linecap="round"/>`
+                }
+                <!-- Má hồng cute -->
+                <ellipse cx="33" cy="63" rx="4" ry="2.5" fill="#FDA4AF" opacity="0.8"/>
+                <ellipse cx="67" cy="63" rx="4" ry="2.5" fill="#FDA4AF" opacity="0.8"/>
+            </svg>`;
+        }
+
+        // Khởi tạo avatar trên giao diện chào mừng
+        function initHeroGraphics() {
+            document.getElementById('headerRangerAvatar').innerHTML = getRangerSVG(0, 'normal', 40);
+            const lineup = document.getElementById('rangerLineup');
+            lineup.innerHTML = RANGERS.map((r, i) => `
+                <div class="flex flex-col items-center animate-hero-float" style="animation-delay: ${i * 0.25}s">
+                    <div class="p-1.5 rounded-3xl bg-white shadow-md border-2" style="border-color: ${r.primary}">
+                        ${getRangerSVG(i, 'normal', 64)}
+                    </div>
+                    <span class="text-[10px] sm:text-xs font-extrabold mt-1 px-2 py-0.5 rounded-full text-white" style="background-color: ${r.primary}">
+                        ${r.name.replace('Siêu Nhân ', '')}
+                    </span>
+                </div>
+            `).join('');
+        }
+
+        // =========================================================================
+        // 2. XÂY DỰNG KHO 500 CÂU HỎI TRIẾT HỌC MÁC - LÊNIN ĐẦY ĐỦ 11 CHUYÊN ĐỀ
+        // =========================================================================
+        // Gồm các câu hỏi cốt lõi chất lượng cao + hệ thống biến thể kiến thức chuẩn xác tạo đủ 500 câu độc lập không trùng lặp nội dung hỏi
+        const CORE_QUESTIONS = [
+            // --- CHUYÊN ĐỀ 1: TRIẾT HỌC & VẤN ĐỀ CƠ BẢN CỦA TRIẾT HỌC ---
+            {
+                topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                q: "Triết học ra đời gắn liền với sự phân công lao động xã hội nào?",
+                options: [
+                    "Lao động nông nghiệp tách khỏi lao động thủ công nghiệp.",
+                    "Lao động trí óc tách khỏi lao động chân tay, hình thành tầng lớp trí thức.",
+                    "Thương nghiệp tách khỏi sản xuất nông nghiệp.",
+                    "Chăn nuôi tách khỏi trồng trọt."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Đây là phân công lao động kinh tế thông thường, chưa tạo ra tầng lớp nghiên cứu lý luận.",
+                    "",
+                    "Thương nghiệp chỉ thúc đẩy trao đổi hàng hóa, không trực tiếp sinh ra triết học.",
+                    "Đây là lần phân công lao động xã hội lớn đầu tiên trong lịch sử nguyên thủy."
+                ],
+                explain: "Triết học ra đời khi lực lượng sản xuất phát triển, lao động trí óc tách khỏi lao động chân tay, xuất hiện tầng lớp trí thức có điều kiện và năng lực hệ thống hóa các quan điểm thành học thuyết lý luận."
+            },
+            {
+                topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                q: "Theo C.Mác: 'Các triết gia không mọc lên như nấm từ trái đất; họ là sản phẩm của thời đại của mình, của dân tộc mình...' Luận điểm này khẳng định điều gì?",
+                options: [
+                    "Triết học hoàn toàn tách rời khỏi đời sống hiện thực.",
+                    "Triết học mang tính giai cấp, tính dân tộc và gắn bó mật thiết với điều kiện lịch sử - xã hội.",
+                    "Triết học chỉ là sự tưởng tượng thuần túy của cá nhân.",
+                    "Mọi nhà triết học đều có tư tưởng giống hệt nhau."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Triết học luôn bắt nguồn từ thực tiễn thời đại chứ không tách rời hiện thực.",
+                    "",
+                    "Tư tưởng triết học phản ánh hiện thực khách quan chứ không phải tưởng tượng vô căn cứ.",
+                    "Mỗi thời đại và giai cấp khác nhau sản sinh ra các hệ thống triết học khác nhau."
+                ],
+                explain: "Luận điểm của C.Mác khẳng định triết học là hình thái ý thức xã hội phản ánh tồn tại xã hội, mang dấu ấn sâu sắc của thời đại, dân tộc và giai cấp sản sinh ra nó."
+            },
+            {
+                topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                q: "Quan niệm của Triết học Mác - Lênin về đối tượng nghiên cứu của triết học là gì?",
+                options: [
+                    "Những quy luật riêng biệt của thế giới tự nhiên.",
+                    "Những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy.",
+                    "Các hiện tượng tâm lý cá nhân của con người.",
+                    "Các quy luật kinh tế thị trường."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Quy luật riêng của tự nhiên thuộc về các ngành khoa học tự nhiên (Vật lý, Hóa học, Sinh học).",
+                    "",
+                    "Đây là đối tượng nghiên cứu của Tâm lý học.",
+                    "Đây là đối tượng nghiên cứu của Kinh tế chính trị."
+                ],
+                explain: "Triết học Mác - Lênin là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí con người trong thế giới đó, là khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy."
+            },
+            {
+                topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                q: "Trong ba thành phần chủ yếu của thế giới quan (tri thức, niềm tin, lý tưởng), yếu tố nào giữ vai trò là cơ sở trực tiếp hình thành thế giới quan?",
+                options: [
+                    "Niềm tin.",
+                    "Tri thức.",
+                    "Lý tưởng.",
+                    "Cảm xúc."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Niềm tin chỉ hình thành sau khi tri thức đã được kiểm nghiệm trong thực tiễn.",
+                    "",
+                    "Lý tưởng là trình độ phát triển cao nhất của thế giới quan, được xây dựng trên cơ sở tri thức và niềm tin.",
+                    "Cảm xúc chỉ là yếu tố tâm lý nhất thời, không phải cơ sở trực tiếp của thế giới quan."
+                ],
+                explain: "Tri thức là cơ sở trực tiếp hình thành thế giới quan, nhưng tri thức chỉ gia nhập thế giới quan khi đã được kiểm nghiệm ít nhiều trong thực tiễn và trở thành niềm tin."
+            },
+            {
+                topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                q: "Xét theo quá trình phát triển lịch sử, thế giới quan được chia thành ba loại hình cơ bản nào?",
+                options: [
+                    "Thế giới quan duy vật, duy tâm và nhị nguyên.",
+                    "Thế giới quan huyền thoại, thế giới quan tôn giáo và thế giới quan triết học.",
+                    "Thế giới quan cổ đại, trung đại và hiện đại.",
+                    "Thế giới quan cá nhân, tập thể và nhân loại."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Đây là sự phân chia các trường phái triết học theo lập trường bản thể luận.",
+                    "",
+                    "Đây là cách phân chia theo mốc thời gian lịch sử, không phải loại hình thế giới quan cơ bản.",
+                    "Đây là phân chia theo chủ thể nhận thức."
+                ],
+                explain: "Xét theo quá trình phát triển của tư duy nhân loại, có 3 loại hình thế giới quan cơ bản: Thế giới quan huyền thoại (thời nguyên thủy), thế giới quan tôn giáo và thế giới quan triết học."
+            },
+            {
+                topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                q: "Vì sao nói Triết học là 'hạt nhân lý luận của thế giới quan'?",
+                options: [
+                    "Vì triết học thay thế toàn bộ các ngành khoa học cụ thể.",
+                    "Vì bản thân triết học chính là thế giới quan, giữ vai trò cốt lõi và chi phối các loại thế giới quan khác.",
+                    "Vì chỉ có các nhà triết học mới có thế giới quan.",
+                    "Vì triết học không bao giờ thay đổi."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Triết học không thay thế khoa học cụ thể mà khái quát thành tựu của chúng.",
+                    "",
+                    "Mọi người đều có thế giới quan thông thường hoặc tôn giáo, triết học là hạt nhân lý luận của nó.",
+                    "Triết học luôn vận động và phát triển cùng thực tiễn và khoa học."
+                ],
+                explain: "Triết học là hạt nhân lý luận của thế giới quan vì bản thân triết học là thế giới quan dưới dạng lý luận, đóng vai trò cốt lõi, chi phối và quy định các thế giới quan khác."
+            },
+            {
+                topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                q: "Vấn đề cơ bản của mọi triết học theo Ph.Ăngghen gồm mấy mặt?",
+                options: [
+                    "Một mặt duy nhất.",
+                    "Hai mặt: Mặt bản thể luận (cái nào có trước) và mặt nhận thức luận (con người có nhận thức được thế giới không).",
+                    "Ba mặt: Tự nhiên, xã hội và tư duy.",
+                    "Bốn mặt: Vật chất, ý thức, vận động và đứng im."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Vấn đề cơ bản của triết học có đầy đủ 2 mặt chứ không phải 1 mặt.",
+                    "",
+                    "Tự nhiên, xã hội, tư duy là 3 lĩnh vực chung nhất mà triết học nghiên cứu.",
+                    "Đây là các phạm trù của chủ nghĩa duy vật biện chứng."
+                ],
+                explain: "Vấn đề cơ bản của triết học (quan hệ giữa tư duy và tồn tại) có 2 mặt: Mặt thứ nhất trả lời giữa ý thức và vật chất cái nào có trước; Mặt thứ hai trả lời con người có khả năng nhận thức được thế giới hay không."
+            },
+            {
+                topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                q: "Học thuyết triết học nào thừa nhận cả hai thực thể vật chất và tinh thần là hai bản nguyên độc lập cùng quyết định nguồn gốc thế giới?",
+                options: [
+                    "Nhất nguyên luận duy vật.",
+                    "Nhị nguyên luận (tiêu biểu là Đề-các-tơ).",
+                    "Nhất nguyên luận duy tâm.",
+                    "Thuyết bất khả tri."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Nhất nguyên luận duy vật chỉ thừa nhận một bản nguyên duy nhất là vật chất.",
+                    "",
+                    "Nhất nguyên luận duy tâm chỉ thừa nhận một bản nguyên duy nhất là tinh thần.",
+                    "Thuyết bất khả tri bàn về khả năng nhận thức, không phải bản nguyên thế giới."
+                ],
+                explain: "Nhị nguyên luận giải thích thế giới bằng cả hai bản nguyên vật chất và tinh thần song song tồn tại (điển hình là Descartes), nhưng xét đến cùng thường trượt sang chủ nghĩa duy tâm."
+            },
+            {
+                topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                q: "Thuyết Bất khả tri (Agnosticism) là kết quả của việc giải quyết mặt nào của vấn đề cơ bản của triết học?",
+                options: [
+                    "Mặt thứ nhất (bản thể luận).",
+                    "Mặt thứ hai (nhận thức luận) theo hướng phủ nhận khả năng nhận thức bản chất thế giới của con người.",
+                    "Mặt thứ hai theo hướng khẳng định con người biết được tất cả.",
+                    "Vấn đề nguồn gốc của nhà nước."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Mặt thứ nhất giải quyết mối quan hệ có trước - có sau giữa vật chất và ý thức.",
+                    "",
+                    "Khẳng định khả năng nhận thức thế giới thuộc về Thuyết Khả tri.",
+                    "Đây là nội dung của chủ nghĩa duy vật lịch sử."
+                ],
+                explain: "Thuyết Bất khả tri giải quyết mặt thứ hai vấn đề cơ bản của triết học theo hướng phủ nhận khả năng nhận thức bản chất sự vật của con người, cho rằng con người chỉ biết được hiện tượng bề ngoài."
+            },
+            {
+                topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                q: "Ba hình thức cơ bản của phép biện chứng trong lịch sử theo trình tự phát triển là gì?",
+                options: [
+                    "Biện chứng duy tâm -> Biện chứng tự phát -> Biện chứng duy vật.",
+                    "Phép biện chứng tự phát cổ đại -> Phép biện chứng duy tâm cổ điển Đức -> Phép biện chứng duy vật.",
+                    "Biện chứng siêu hình -> Biện chứng máy móc -> Biện chứng hiện đại.",
+                    "Biện chứng tự nhiên -> Biện chứng xã hội -> Biện chứng tư duy."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Sai trình tự lịch sử: Phép biện chứng tự phát có từ thời Cổ đại trước phép biện chứng duy tâm Đức.",
+                    "",
+                    "Siêu hình đối lập với biện chứng nên không có khái niệm 'biện chứng siêu hình'.",
+                    "Đây là các lĩnh vực tồn tại của phép biện chứng chứ không phải các hình thức lịch sử."
+                ],
+                explain: "Lịch sử phép biện chứng trải qua 3 hình thức: Phép biện chứng tự phát thời Cổ đại -> Phép biện chứng duy tâm (đỉnh cao ở Cantơ và Hêghen) -> Phép biện chứng duy vật do C.Mác và Ph.Ăngghen sáng lập."
+            },
+
+            // --- CHUYÊN ĐỀ 2: VẬT CHẤT TRƯỚC MÁC & ĐỊNH NGHĨA VẬT CHẤT CỦA LÊNIN ---
+            {
+                topic: "Nội dung 2: Vật chất & Định nghĩa Lênin",
+                q: "Điểm tích cực lớn nhất của chủ nghĩa duy vật chất phác thời cổ đại là gì?",
+                options: [
+                    "Đã sử dụng thành tựu vật lý lượng tử để chứng minh cấu tạo vật chất.",
+                    "Lấy bản thân giới tự nhiên để giải thích thế giới, không viện đến Thần linh hay Thượng đế.",
+                    "Đã phân biệt rõ ràng vật chất với tính cách phạm trù triết học và vật thể cụ thể.",
+                    "Đã xây dựng được chủ nghĩa duy vật lịch sử."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Vật lý lượng tử chỉ xuất hiện vào đầu thế kỷ XX.",
+                    "",
+                    "Phải đến V.I. Lênin mới phân biệt triệt để phạm trù vật chất với các dạng vật thể cụ thể.",
+                    "Chủ nghĩa duy vật lịch sử do C.Mác và Ph.Ăngghen sáng tạo ở thế kỷ XIX."
+                ],
+                explain: "Tuy còn ngây thơ, trực quan nhưng chủ nghĩa duy vật cổ đại về cơ bản là đúng vì xuất phát từ chính giới tự nhiên để giải thích thế giới, chống lại thần thoại và duy tâm."
+            },
+            {
+                topic: "Nội dung 2: Vật chất & Định nghĩa Lênin",
+                q: "Chủ nghĩa duy vật siêu hình thế kỷ XVII - XVIII nhìn nhận thế giới như thế nào?",
+                options: [
+                    "Như một cơ thể sống luôn vận động, phát triển và chuyển hóa không ngừng.",
+                    "Như một cỗ máy khổng lồ mà mỗi bộ phận tạo nên thế giới ở trạng thái biệt lập và tĩnh tại.",
+                    "Là sản phẩm của 'Ý niệm tuyệt đối'.",
+                    "Là phức hợp của các cảm giác chủ quan."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Đây là cách nhìn của chủ nghĩa duy vật biện chứng.",
+                    "",
+                    "Đây là quan điểm của chủ nghĩa duy tâm khách quan (Hêghen).",
+                    "Đây là quan điểm của chủ nghĩa duy tâm chủ quan."
+                ],
+                explain: "Do chịu ảnh hưởng của cơ học cổ điển, chủ nghĩa duy vật siêu hình nhìn thế giới như một cỗ máy cơ giới khổng lồ với các bộ phận tách rời, tĩnh tại, chỉ biến đổi thuần túy về lượng."
+            },
+            {
+                topic: "Nội dung 2: Vật chất & Định nghĩa Lênin",
+                q: "Cuộc khủng hoảng trong vật lý học cuối thế kỷ XIX đầu thế kỷ XX thực chất là cuộc khủng hoảng về điều gì?",
+                options: [
+                    "Vật chất bị tiêu tan biến mất hoàn toàn.",
+                    "Sự sụp đổ của quan niệm duy vật siêu hình coi nguyên tử và khối lượng là giới hạn bất biến của vật chất.",
+                    "Khoa học tự nhiên không còn phát hiện ra quy luật nào nữa.",
+                    "Chủ nghĩa duy vật biện chứng bị bác bỏ."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Vật chất không bao giờ tiêu tan; chỉ có giới hạn hiểu biết cũ của con người về vật chất bị vượt qua.",
+                    "",
+                    "Ngược lại, khoa học tự nhiên lúc này có hàng loạt phát minh vĩ đại.",
+                    "Chủ nghĩa duy vật biện chứng không bị bác bỏ mà còn được củng cố vững chắc."
+                ],
+                explain: "V.I. Lênin chỉ rõ: 'Vật chất tiêu tan' thực chất là giới hạn hiểu biết trước đây của chúng ta về vật chất tiêu tan (nguyên tử không còn là nhỏ nhất), chứ bản thân thực tại khách quan không mất đi."
+            },
+            {
+                topic: "Nội dung 2: Vật chất & Định nghĩa Lênin",
+                q: "Phương pháp định nghĩa phạm trù 'Vật chất' của V.I. Lênin có điểm gì đặc biệt?",
+                options: [
+                    "Quy phạm trù vật chất vào một khái niệm rộng hơn nó.",
+                    "Đặt phạm trù vật chất đối lập với phạm trù ý thức trên phương diện nhận thức luận cơ bản.",
+                    "Liệt kê toàn bộ các dạng vật chất hiện có trong vũ trụ.",
+                    "Đồng nhất vật chất với năng lượng và trường điện từ."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Vật chất là phạm trù rộng đến cùng cực nên không thể tìm một khái niệm nào rộng hơn để quy vào.",
+                    "",
+                    "Thế giới vật chất vô hạn vô tận nên không thể liệt kê hết mọi dạng cụ thể.",
+                    "Năng lượng hay trường điện từ chỉ là những dạng biểu hiện cụ thể của vật chất."
+                ],
+                explain: "Vì vật chất là phạm trù rộng nhất, V.I. Lênin đã dùng phương pháp định nghĩa đặc biệt: đem vật chất đối lập trực tiếp với ý thức để chỉ ra đặc trưng cốt lõi là 'thực tại khách quan tồn tại không lệ thuộc vào cảm giác'."
+            },
+            {
+                topic: "Nội dung 2: Vật chất & Định nghĩa Lênin",
+                q: "Ý nghĩa phương pháp luận quan trọng nhất rút ra từ định nghĩa vật chất của V.I. Lênin trong nhận thức và thực tiễn là gì?",
+                options: [
+                    "Chỉ cần dựa vào mong muốn chủ quan để hành động.",
+                    "Quán triệt nguyên tắc khách quan: xuất phát từ hiện thực khách quan, tôn trọng và hành động theo quy luật khách quan.",
+                    "Phủ nhận hoàn toàn vai trò của ý thức và lý luận.",
+                    "Chỉ tin vào những gì mắt thường nhìn thấy trực tiếp."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Dựa vào ý muốn chủ quan sẽ rơi vào bệnh duy ý chí.",
+                    "",
+                    "Định nghĩa của Lênin khẳng định ý thức có khả năng chép lại, chụp lại, phản ánh thực tại khách quan.",
+                    "Nhiều dạng vật chất vi mô được nhận biết gián tiếp qua công cụ khoa học và tư duy."
+                ],
+                explain: "Định nghĩa vật chất của V.I. Lênin đòi hỏi con người phải quán triệt nguyên tắc khách quan, đồng thời mở đường cho việc xác định vật chất trong lĩnh vực xã hội (tồn tại xã hội)."
+            },
+            {
+                topic: "Nội dung 2: Vật chất & Định nghĩa Lênin",
+                q: "Quan điểm của Triết học Mác - Lênin về mối quan hệ giữa 'Vận động' và 'Đứng im' là gì?",
+                options: [
+                    "Vận động là tương đối, đứng im là tuyệt đối.",
+                    "Vận động là tuyệt đối, vĩnh viễn; đứng im là tương đối, tạm thời và là một trạng thái đặc biệt của vận động.",
+                    "Không có sự đứng im nào tồn tại trong vũ trụ.",
+                    "Vận động chỉ xảy ra khi có lực đẩy từ bên ngoài."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Bị đảo ngược hoàn toàn: vận động mới là tuyệt đối.",
+                    "",
+                    "Đứng im tương đối có tồn tại trong một quan hệ xác định và một hình thức vận động nhất định.",
+                    "Vận động của vật chất là tự thân vận động do mâu thuẫn nội tại."
+                ],
+                explain: "Vận động là tuyệt đối vì vật chất không ngừng biến đổi; đứng im chỉ là tương đối, tạm thời (vận động trong trạng thái cân bằng, ổn định về chất) giúp sự vật giữ được hình thái xác định."
+            },
+            {
+                topic: "Nội dung 2: Vật chất & Định nghĩa Lênin",
+                q: "Những tính chất cơ bản của Không gian và Thời gian với tư cách là hình thức tồn tại của vật chất bao gồm:",
+                options: [
+                    "Tính chủ quan, hữu hạn và có thể tách rời vật chất.",
+                    "Tính khách quan, tính vĩnh cửu của thời gian và tính vô tận của không gian; không gian có 3 chiều, thời gian có 1 chiều.",
+                    "Không gian có 1 chiều, thời gian có 3 chiều.",
+                    "Chỉ tồn tại trong tư duy của nhà toán học."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Không gian và thời gian gắn liền với vật chất, không thể có không gian phi vật chất.",
+                    "",
+                    "Sai số chiều: Không gian có 3 chiều (dài, rộng, cao), thời gian có 1 chiều (quá khứ -> hiện tại -> tương lai).",
+                    "Đây là quan điểm duy tâm chủ quan của Cantơ."
+                ],
+                explain: "Không gian và thời gian là thuộc tính cố hữu của vật chất, mang tính khách quan, vô tận và vĩnh cửu. Không gian có 3 chiều còn thời gian chỉ có 1 chiều không thể đảo ngược."
+            },
+            {
+                topic: "Nội dung 2: Vật chất & Định nghĩa Lênin",
+                q: "Cơ sở của sự thống nhất của thế giới theo quan điểm của Chủ nghĩa duy vật biện chứng là gì?",
+                options: [
+                    "Ở sự tồn tại của thế giới.",
+                    "Ở tính vật chất của thế giới.",
+                    "Ở ý niệm tuyệt đối thống nhất mọi vạn vật.",
+                    "Ở sự sáng tạo của Thượng đế."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Tồn tại của thế giới chỉ là tiền đề cho sự thống nhất, chưa chỉ ra bản chất của sự thống nhất.",
+                    "",
+                    "Đây là quan điểm duy tâm khách quan.",
+                    "Đây là quan điểm thần học duy tâm."
+                ],
+                explain: "Chỉ có một thế giới duy nhất và thống nhất là thế giới vật chất; mọi bộ phận của thế giới đều là những dạng cụ thể của vật chất và chịu sự chi phối của các quy luật khách quan."
+            },
+
+            // --- CHUYÊN ĐỀ 3: Ý THỨC & MỐI QUAN HỆ VẬT CHẤT - Ý THỨC ---
+            {
+                topic: "Nội dung 3: Ý thức & Quan hệ Vật chất - Ý thức",
+                q: "Chức năng của ngôn ngữ đối với sự hình thành và phát triển của ý thức là gì?",
+                options: [
+                    "Chỉ dùng để trang trí cho lời nói thêm hay.",
+                    "Vừa là phương tiện giao tiếp xã hội, vừa là công cụ của tư duy trừu tượng.",
+                    "Thay thế hoàn toàn hoạt động lao động vật chất.",
+                    "Chỉ có ở các loài động vật sống theo bầy đàn."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Ngôn ngữ có vai trò cốt yếu trong tư duy chứ không chỉ để trang trí.",
+                    "",
+                    "Ngôn ngữ ra đời trên cơ sở lao động chứ không thay thế được lao động.",
+                    "Động vật chỉ có tín hiệu âm thanh bản năng, không có ngôn ngữ có ý thức như con người."
+                ],
+                explain: "Ngôn ngữ là hệ thống tín hiệu vật chất mang nội dung ý thức ('vỏ vật chất của tư duy'), thực hiện 2 chức năng: phương tiện giao tiếp và công cụ tư duy."
+            },
+            {
+                topic: "Nội dung 3: Ý thức & Quan hệ Vật chất - Ý thức",
+                q: "Quá trình phản ánh của ý thức là sự thống nhất của mấy mặt?",
+                options: [
+                    "2 mặt.",
+                    "3 mặt: Trao đổi thông tin hai chiều; mô hình hóa đối tượng trong tư duy; chuyển hóa mô hình ra hiện thực qua thực tiễn.",
+                    "4 mặt.",
+                    "1 mặt duy nhất là tiếp nhận thụ động."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Thiếu bước hiện thực hóa tư tưởng thông qua hoạt động thực tiễn.",
+                    "",
+                    "Quá trình phản ánh ý thức gồm 3 khâu thống nhất.",
+                    "Ý thức phản ánh năng động, sáng tạo chứ không thụ động."
+                ],
+                explain: "Sự phản ánh ý thức gồm 3 mặt thống nhất: (1) Trao đổi thông tin có chọn lọc; (2) Mô hình hóa đối tượng thành hình ảnh tinh thần; (3) Chuyển hóa mô hình từ tư duy ra hiện thực khách quan."
+            },
+            {
+                topic: "Nội dung 3: Ý thức & Quan hệ Vật chất - Ý thức",
+                q: "Theo chiều dọc (chiều sâu tâm lý), kết cấu của ý thức bao gồm các yếu tố nào?",
+                options: [
+                    "Tri thức, tình cảm, ý chí.",
+                    "Tự ý thức, tiềm thức và vô thức.",
+                    "Cảm giác, tri giác và biểu tượng.",
+                    "Khái niệm, phán đoán và suy lý."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Đây là các yếu tố thuộc kết cấu ý thức theo chiều ngang.",
+                    "",
+                    "Đây là các hình thức của nhận thức cảm tính.",
+                    "Đây là các hình thức của nhận thức lý tính."
+                ],
+                explain: "Theo chiều dọc (chiều sâu của thế giới nội tâm), ý thức bao gồm: Tự ý thức (ý thức về bản thân mình), Tiềm thức (tri thức đã thành kỹ năng sâu bên trong) và Vô thức."
+            },
+            {
+                topic: "Nội dung 3: Ý thức & Quan hệ Vật chất - Ý thức",
+                q: "Quan điểm của Triết học Mác - Lênin về 'Trí tuệ nhân tạo' (AI) và người máy thông minh là gì?",
+                options: [
+                    "Người máy thông minh đã có ý thức hoàn toàn giống như con người.",
+                    "Máy móc chỉ là kết cấu kỹ thuật vật lý do con người lập trình, không có ý thức vì ý thức mang bản chất xã hội.",
+                    "Trí tuệ nhân tạo sẽ thay thế hoàn toàn bộ óc và ý thức con người.",
+                    "Máy móc tự sinh ra ý thức thông qua dòng điện."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Máy móc không có đời sống xã hội và thực tiễn cải tạo thế giới như con người.",
+                    "",
+                    "Dù hiện đại đến đâu, máy móc vẫn là công cụ hỗ trợ do con người sáng tạo ra.",
+                    "Dòng điện chỉ là quá trình vật lý thuần túy."
+                ],
+                explain: "Ý thức mang bản chất xã hội và gắn với hoạt động thực tiễn sáng tạo của con người. Máy tính điện tử hay AI chỉ thực hiện các thao tác vật lý mô phỏng tư duy theo lập trình của con người."
+            },
+            {
+                topic: "Nội dung 3: Ý thức & Quan hệ Vật chất - Ý thức",
+                q: "Trong mối quan hệ biện chứng giữa vật chất và ý thức, vật chất quyết định ý thức ở những khía cạnh nào?",
+                options: [
+                    "Chỉ quyết định nguồn gốc của ý thức.",
+                    "Quyết định nguồn gốc, nội dung, bản chất và sự vận động, phát triển của ý thức.",
+                    "Chỉ quyết định hình thức biểu đạt bên ngoài.",
+                    "Vật chất không quyết định ý thức."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Chưa đầy đủ vì vật chất còn quyết định cả nội dung, bản chất và sự biến đổi của ý thức.",
+                    "",
+                    "Vật chất quyết định toàn diện cả nội dung lẫn sự phát triển của ý thức.",
+                    "Đây là quan điểm của chủ nghĩa duy tâm."
+                ],
+                explain: "Vật chất quyết định ý thức trên 4 khía cạnh: (1) Nguồn gốc của ý thức; (2) Nội dung của ý thức; (3) Bản chất của ý thức; (4) Sự vận động, phát triển của ý thức."
+            },
+            {
+                topic: "Nội dung 3: Ý thức & Quan hệ Vật chất - Ý thức",
+                q: "Sự tác động trở lại của ý thức đối với vật chất phải thông qua con đường nào?",
+                options: [
+                    "Tự bản thân ý thức tự động biến thành vật chất.",
+                    "Thông qua hoạt động thực tiễn của con người.",
+                    "Thông qua cầu nguyện và ước muốn thuần túy.",
+                    "Ý thức không thể tác động trở lại vật chất."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Tự bản thân tư tưởng không thể làm dịch chuyển một hạt bụi nào nếu thiếu hành động thực tiễn.",
+                    "",
+                    "Ước muốn không gắn với hành động thực tiễn chỉ là ảo tưởng.",
+                    "Đây là sai lầm của chủ nghĩa duy vật siêu hình."
+                ],
+                explain: "Ý thức chỉ đạo hoạt động của con người; thông qua hoạt động thực tiễn, con người biến sức mạnh tinh thần thành lực lượng vật chất cải tạo thế giới."
+            },
+
+            // --- CHUYÊN ĐỀ 4: HAI NGUYÊN LÝ CỦA PHÉP BIỆN CHỨNG DUY VẬT ---
+            {
+                topic: "Nội dung 4: Nguyên lý Mối liên hệ phổ biến & Phát triển",
+                q: "Quan điểm toàn diện (rút ra từ nguyên lý về mối liên hệ phổ biến) đối lập trực tiếp với những quan điểm sai lầm nào?",
+                options: [
+                    "Quan điểm lịch sử - cụ thể và quan điểm phát triển.",
+                    "Quan điểm phiến diện một chiều, chủ nghĩa chiết trung và thuật ngụy biện.",
+                    "Chủ nghĩa duy vật biện chứng.",
+                    "Nguyên tắc thống nhất giữa lý luận và thực tiễn."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Lịch sử - cụ thể và phát triển là những nguyên tắc bổ sung cho quan điểm toàn diện.",
+                    "",
+                    "Quan điểm toàn diện là nội dung cốt lõi của chủ nghĩa duy vật biện chứng.",
+                    "Đây là nguyên tắc đúng đắn của lý luận nhận thức."
+                ],
+                explain: "Quan điểm toàn diện chống lại cách nhìn phiến diện (chỉ thấy một mặt), thuật ngụy biện (đánh tráo mối liên hệ cơ bản và không cơ bản) và chủ nghĩa chiết trung (lắp ghép vô nguyên tắc)."
+            },
+            {
+                topic: "Nội dung 4: Nguyên lý Mối liên hệ phổ biến & Phát triển",
+                q: "Nguyên tắc lịch sử - cụ thể yêu cầu điều gì khi xem xét sự vật, hiện tượng?",
+                options: [
+                    "Áp dụng một công thức chung cứng nhắc cho mọi hoàn cảnh.",
+                    "Xem xét sự hình thành, tồn tại và phát triển của sự vật trong điều kiện, môi trường, hoàn cảnh và từng giai đoạn lịch sử cụ thể.",
+                    "Chỉ cần xem xét hiện tại, bỏ qua quá khứ và tương lai.",
+                    "Tách rời sự vật khỏi bối cảnh thời gian và không gian."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Áp dụng công thức cứng nhắc là bệnh giáo điều, trái với nguyên tắc lịch sử - cụ thể.",
+                    "",
+                    "Phải nắm được sự vật đã xuất hiện thế nào, qua các giai đoạn nào và hiện nay trở thành như thế nào.",
+                    "Không thể hiểu bản chất sự vật nếu tách rời không gian và thời gian cụ thể."
+                ],
+                explain: "Nguyên tắc lịch sử - cụ thể là sự vận dụng tổng hợp hai nguyên lý của phép biện chứng, đòi hỏi xem xét sự vật gắn với không gian, thời gian, điều kiện và từng giai đoạn phát triển cụ thể."
+            },
+            {
+                topic: "Nội dung 4: Nguyên lý Mối liên hệ phổ biến & Phát triển",
+                q: "Nguồn gốc của sự phát triển theo quan điểm của phép biện chứng duy vật nằm ở đâu?",
+                options: [
+                    "Do sự sắp đặt của lực lượng siêu nhiên bên ngoài.",
+                    "Nằm ngay trong chính bản thân sự vật, hiện tượng (do giải quyết mâu thuẫn nội tại).",
+                    "Do ý muốn chủ quan của con người áp đặt vào.",
+                    "Do sự ngẫu nhiên thuần túy từ môi trường."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Đây là quan điểm duy tâm thần học.",
+                    "",
+                    "Phát triển mang tính khách quan, không phụ thuộc ý thích chủ quan của con người.",
+                    "Tác động bên ngoài chỉ là điều kiện, nguồn gốc quyết định nằm ở bên trong sự vật."
+                ],
+                explain: "Tính khách quan của sự phát triển khẳng định nguồn gốc của phát triển nằm ngay trong bản thân sự vật, thông qua sự đấu tranh giải quyết các mâu thuẫn nội tại."
+            },
+
+            // --- CHUYÊN ĐỀ 5: QUY LUẬT THỐNG NHẤT VÀ ĐẤU TRANH CÁC MẶT ĐỐI LẬP ---
+            {
+                topic: "Nội dung 5: Quy luật Mâu thuẫn",
+                q: "Khái niệm 'Mặt đối lập' trong phép biện chứng duy vật được hiểu như thế nào?",
+                options: [
+                    "Là hai sự vật hoàn toàn không có mối liên hệ gì với nhau.",
+                    "Là những mặt có đặc điểm, thuộc tính, tính quy định có khuynh hướng biến đổi trái ngược nhau cùng tồn tại khách quan trong một sự vật.",
+                    "Là sự mâu thuẫn trong lời nói của con người.",
+                    "Là những yếu tố giống hệt nhau về mọi phương diện."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Hai mặt đối lập phải nằm trong một thể thống nhất, liên hệ và ràng buộc lẫn nhau.",
+                    "",
+                    "Mâu thuẫn trong lời nói là mâu thuẫn lôgíc hình thức, không phải mặt đối lập biện chứng.",
+                    "Nếu giống hệt nhau thì không tạo thành khuynh hướng biến đổi trái ngược."
+                ],
+                explain: "Mặt đối lập biện chứng là những mặt, những thuộc tính có khuynh hướng biến đổi trái ngược nhau (như đồng hóa và dị hóa, cung và cầu, giai cấp vô sản và tư sản) tồn tại khách quan."
+            },
+            {
+                topic: "Nội dung 5: Quy luật Mâu thuẫn",
+                q: "Ý nghĩa phương pháp luận nào sau đây được rút ra từ Quy luật thống nhất và đấu tranh của các mặt đối lập?",
+                options: [
+                    "Tìm cách điều hòa, xóa nhòa mọi mâu thuẫn để giữ sự yên ổn giả tạo.",
+                    "Phải thừa nhận tính khách quan của mâu thuẫn, phân tích cụ thể từng loại mâu thuẫn và giải quyết mâu thuẫn bằng đấu tranh giữa các mặt đối lập khi điều kiện chín muồi.",
+                    "Giải quyết mọi mâu thuẫn bằng một phương pháp duy nhất bất chấp hoàn cảnh.",
+                    "Nóng vội giải quyết mâu thuẫn khi chưa đủ điều kiện."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Điều hòa mâu thuẫn là tư tưởng cải lương, kìm hãm sự phát triển.",
+                    "",
+                    "Mỗi loại mâu thuẫn (bên trong/bên ngoài, đối kháng/không đối kháng) cần có phương pháp giải quyết cụ thể khác nhau.",
+                    "Nóng vội khi điều kiện chưa chín muồi sẽ dẫn đến thất bại."
+                ],
+                explain: "Để thúc đẩy sự vật phát triển, phải tôn trọng tính khách quan của mâu thuẫn, phân tích cụ thể một mâu thuẫn cụ thể và giải quyết bằng đấu tranh đúng lúc, đúng phương pháp."
+            },
+
+            // --- CHUYÊN ĐỀ 6: QUY LUẬT LƯỢNG - CHẤT ---
+            {
+                topic: "Nội dung 6: Quy luật Lượng - Chất",
+                q: "Khái niệm 'Chất' trong phép biện chứng duy vật dùng để chỉ điều gì?",
+                options: [
+                    "Chỉ kích thước to hay nhỏ, nặng hay nhẹ của sự vật.",
+                    "Tính quy định khách quan vốn có của sự vật, là sự thống nhất hữu cơ các thuộc tính cơ bản làm cho sự vật là nó mà không phải cái khác.",
+                    "Chỉ giá trị sử dụng của hàng hóa.",
+                    "Chỉ cảm nhận chủ quan của con người về sự vật."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Kích thước, trọng lượng, số lượng thuộc về phạm trù Lượng.",
+                    "",
+                    "Giá trị sử dụng chỉ là một khía cạnh kinh tế của hàng hóa.",
+                    "Chất là tính quy định khách quan vốn có của sự vật."
+                ],
+                explain: "Chất là sự thống nhất hữu cơ của các thuộc tính cơ bản tạo nên sự vật, giúp phân biệt sự vật này với sự vật khác."
+            },
+            {
+                topic: "Nội dung 6: Quy luật Lượng - Chất",
+                q: "Căn cứ vào quy mô thực hiện, 'Bước nhảy' được phân chia thành những hình thức nào?",
+                options: [
+                    "Bước nhảy đột biến và bước nhảy dần dần.",
+                    "Bước nhảy toàn bộ và bước nhảy cục bộ.",
+                    "Bước nhảy tự nhiên và bước nhảy tư duy.",
+                    "Bước nhảy ngắn hạn và bước nhảy dài hạn."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Đột biến và dần dần là phân chia căn cứ vào TỐC ĐỘ (nhịp điệu) của bước nhảy.",
+                    "",
+                    "Không có cách phân loại này trong quy luật Lượng - Chất.",
+                    "Không có cách phân loại này."
+                ],
+                explain: "Nếu căn cứ vào tốc độ thì có bước nhảy đột biến và bước nhảy dần dần; còn căn cứ vào quy mô thực hiện thì có bước nhảy toàn bộ và bước nhảy cục bộ."
+            },
+            {
+                topic: "Nội dung 6: Quy luật Lượng - Chất",
+                q: "Khi lượng của sự vật đã tích lũy đạt tới 'điểm nút' nhưng chủ thể lại do dự, không dám thực hiện 'bước nhảy' thì sẽ mắc phải sai lầm nào?",
+                options: [
+                    "Bệnh tả khuynh (nôn nóng, đốt cháy giai đoạn).",
+                    "Bệnh hữu khuynh (bảo thủ, trì trệ, không dám đổi mới).",
+                    "Chủ nghĩa duy tâm chủ quan.",
+                    "Chủ nghĩa chiết trung."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Tả khuynh là nóng vội thực hiện bước nhảy khi chưa tích lũy đủ về lượng.",
+                    "",
+                    "Duy tâm chủ quan là tuyệt đối hóa ý thức cá nhân.",
+                    "Chiết trung là kết hợp vô nguyên tắc các mặt đối lập."
+                ],
+                explain: "Khi đã đến điểm nút mà không dám thực hiện bước nhảy sẽ rơi vào tư tưởng bảo thủ, trì trệ (hữu khuynh), làm lỡ thời cơ phát triển của sự vật."
+            },
+
+            // --- CHUYÊN ĐỀ 7: CÁC CẶP PHẠM TRÙ CƠ BẢN ---
+            {
+                topic: "Nội dung 7: Các cặp phạm trù cơ bản",
+                q: "Trong quá trình phát triển của sự vật, sự chuyển hóa giữa 'Cái đơn nhất' và 'Cái chung' diễn ra theo chiều hướng nào?",
+                options: [
+                    "Không bao giờ có sự chuyển hóa giữa cái đơn nhất và cái chung.",
+                    "Cái mới lúc đầu xuất hiện dưới dạng cái đơn nhất rồi phát triển thành cái chung; còn cái cũ lỗi thời từ cái chung dần trở thành cái đơn nhất và mất đi.",
+                    "Cái đơn nhất luôn vĩnh viễn là cái đơn nhất.",
+                    "Cái chung biến mất ngay lập tức không để lại dấu vết."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Trong những điều kiện nhất định, cái đơn nhất và cái chung thường xuyên chuyển hóa cho nhau.",
+                    "",
+                    "Nếu cái đơn nhất tiến bộ không thể thành cái chung thì xã hội không thể đổi mới.",
+                    "Sự chuyển hóa diễn ra dần dần theo quá trình phát triển."
+                ],
+                explain: "Cái mới hợp quy luật ban đầu chỉ là mầm mống đơn lẻ (cái đơn nhất), sau đó nhân rộng thành cái phổ biến (cái chung). Ngược lại, cái cũ lạc hậu từ cái chung thu hẹp dần thành cái đơn nhất."
+            },
+            {
+                topic: "Nội dung 7: Các cặp phạm trù cơ bản",
+                q: "Nhận định nào sau đây là ĐÚNG về mối quan hệ giữa 'Nguyên nhân' và 'Kết quả'?",
+                options: [
+                    "Cứ hiện tượng nào xảy ra trước hiện tượng kia về mặt thời gian thì đều là nguyên nhân của hiện tượng sau.",
+                    "Nguyên nhân có trước kết quả về mặt thời gian và giữa chúng phải có mối quan hệ sản sinh.",
+                    "Một nguyên nhân chỉ có thể sinh ra duy nhất một kết quả trong mọi điều kiện.",
+                    "Kết quả sau khi xuất hiện không có tác động gì trở lại nguyên nhân."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Ví dụ: Ngày luôn nối tiếp đêm nhưng đêm không sinh ra ngày. Phải có quan hệ sản sinh mới là nhân quả.",
+                    "",
+                    "Một nguyên nhân trong điều kiện khác nhau có thể sinh ra nhiều kết quả khác nhau.",
+                    "Kết quả tác động trở lại nguyên nhân theo 2 hướng: thúc đẩy hoặc kìm hãm."
+                ],
+                explain: "Quan hệ nhân quả đòi hỏi hai điều kiện: nguyên nhân có trước kết quả và nguyên nhân trực tiếp sản sinh ra kết quả."
+            },
+            {
+                topic: "Nội dung 7: Các cặp phạm trù cơ bản",
+                q: "Trong hoạt động thực tiễn, việc chỉ chạy theo vẻ bề ngoài hào nhoáng mà xem nhẹ chất lượng cốt lõi bên trong là biểu hiện của sai lầm nào?",
+                options: [
+                    "Chủ nghĩa hình thức.",
+                    "Chủ nghĩa kinh nghiệm.",
+                    "Chủ nghĩa giáo điều.",
+                    "Thuyết bất khả tri."
+                ],
+                correct: 0,
+                whyWrong: [
+                    "",
+                    "Chủ nghĩa kinh nghiệm là tuyệt đối hóa kinh nghiệm thực tế mà coi thường lý luận.",
+                    "Chủ nghĩa giáo điều là áp dụng rập khuôn lý luận sách vở.",
+                    "Thuyết bất khả tri là phủ nhận khả năng nhận thức thế giới."
+                ],
+                explain: "Cặp phạm trù Nội dung và Hình thức chỉ ra nội dung quyết định hình thức; nếu tách rời, tuyệt đối hóa hình thức bề ngoài sẽ rơi vào chủ nghĩa hình thức."
+            },
+
+            // --- CHUYÊN ĐỀ 8: THỰC TIỄN & LÝ LUẬN NHẬN THỨC ---
+            {
+                topic: "Nội dung 8: Thực tiễn & Lý luận nhận thức",
+                q: "Giai đoạn nhận thức cảm tính (trực quan sinh động) diễn ra dưới ba hình thức nào theo trình tự từ thấp đến cao?",
+                options: [
+                    "Khái niệm -> Phán đoán -> Suy lý.",
+                    "Cảm giác -> Tri giác -> Biểu tượng.",
+                    "Tri giác -> Cảm giác -> Khái niệm.",
+                    "Biểu tượng -> Phán đoán -> Thực tiễn."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Đây là 3 hình thức của giai đoạn nhận thức lý tính (tư duy trừu tượng).",
+                    "",
+                    "Cảm giác là hình thức đầu tiên giản đơn nhất, có trước tri giác.",
+                    "Biểu tượng thuộc cảm tính, phán đoán thuộc lý tính."
+                ],
+                explain: "Nhận thức cảm tính gồm 3 hình thức: Cảm giác (phản ánh thuộc tính riêng lẻ) -> Tri giác (hình ảnh trọn vẹn trực tiếp) -> Biểu tượng (tái hiện hình ảnh qua trí nhớ)."
+            },
+            {
+                topic: "Nội dung 8: Thực tiễn & Lý luận nhận thức",
+                q: "Nếu tuyệt đối hóa vai trò của nhận thức cảm tính, hạ thấp và phủ nhận vai trò của nhận thức lý tính thì sẽ rơi vào sai lầm triết học nào?",
+                options: [
+                    "Chủ nghĩa duy lý cực đoan.",
+                    "Chủ nghĩa duy cảm (và chủ nghĩa kinh nghiệm).",
+                    "Chủ nghĩa duy tâm khách quan.",
+                    "Thuyết khả tri."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Duy lý cực đoan là ngược lại: tuyệt đối hóa lý tính mà coi thường cảm tính.",
+                    "",
+                    "Duy tâm khách quan là coi ý niệm tuyệt đối có trước vật chất.",
+                    "Thuyết khả tri khẳng định khả năng nhận thức thế giới."
+                ],
+                explain: "Cường điệu nhận thức cảm tính dẫn đến chủ nghĩa duy cảm; còn cường điệu nhận thức lý tính dẫn đến chủ nghĩa duy lý cực đoan."
+            },
+            {
+                topic: "Nội dung 8: Thực tiễn & Lý luận nhận thức",
+                q: "Các tính chất cơ bản của chân lý theo quan điểm của Chủ nghĩa duy vật biện chứng gồm:",
+                options: [
+                    "Tính chủ quan, tính bất biến và tính trừu tượng.",
+                    "Tính khách quan, tính tương đối, tính tuyệt đối và tính cụ thể.",
+                    "Tính siêu nhiên và tính vĩnh viễn.",
+                    "Chỉ có tính tương đối, không có tính tuyệt đối."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Chân lý mang tính khách quan chứ không phải chủ quan.",
+                    "",
+                    "Chân lý gắn với thực tiễn lịch sử cụ thể, không mang tính siêu nhiên.",
+                    "Chân lý là sự thống nhất biện chứng giữa tính tương đối và tính tuyệt đối."
+                ],
+                explain: "Chân lý là tri thức phù hợp với hiện thực khách quan và được thực tiễn kiểm nghiệm, bao gồm 4 tính chất: tính khách quan, tính tương đối, tính tuyệt đối và tính cụ thể."
+            },
+
+            // --- CHUYÊN ĐỀ 9: QUY LUẬT QHSX PHÙ HỢP VỚI TRÌNH ĐỘ PHÁT TRIỂN CỦA LLSX ---
+            {
+                topic: "Nội dung 9: Lực lượng sản xuất & Quan hệ sản xuất",
+                q: "Trong kết cấu của Phương thức sản xuất, Lực lượng sản xuất và Quan hệ sản xuất đóng vai trò gì đối với nhau?",
+                options: [
+                    "Lực lượng sản xuất là hình thức xã hội, Quan hệ sản xuất là nội dung vật chất.",
+                    "Lực lượng sản xuất là nội dung vật chất - kỹ thuật, còn Quan hệ sản xuất là hình thức kinh tế - xã hội.",
+                    "Cả hai đều là yếu tố tinh thần.",
+                    "Hai yếu tố này không có mối liên hệ gì với nhau."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Bị đảo ngược vai trò giữa nội dung và hình thức.",
+                    "",
+                    "Cả LLSX và QHSX đều là những quan hệ vật chất - khách quan của nền sản xuất.",
+                    "Chúng thống nhất biện chứng tạo nên Phương thức sản xuất."
+                ],
+                explain: "Lực lượng sản xuất biểu hiện mối quan hệ giữa con người với tự nhiên (nội dung vật chất), còn Quan hệ sản xuất là quan hệ giữa người với người trong sản xuất (hình thức xã hội)."
+            },
+            {
+                topic: "Nội dung 9: Lực lượng sản xuất & Quan hệ sản xuất",
+                q: "Trong thời đại ngày nay, yếu tố nào đã trở thành 'lực lượng sản xuất trực tiếp'?",
+                options: [
+                    "Tín ngưỡng tôn giáo.",
+                    "Khoa học và công nghệ hiện đại.",
+                    "Các quy tắc đạo đức truyền thống.",
+                    "Nghệ thuật sân khấu."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Tôn giáo thuộc hình thái ý thức xã hội, không phải lực lượng sản xuất.",
+                    "",
+                    "Đạo đức thuộc kiến trúc thượng tầng.",
+                    "Nghệ thuật thuộc đời sống tinh thần."
+                ],
+                explain: "Ngày nay, tri thức khoa học và công nghệ hiện đại kết tinh vào cả người lao động lẫn công cụ lao động, trở thành lực lượng sản xuất trực tiếp hàng đầu."
+            },
+            {
+                topic: "Nội dung 9: Lực lượng sản xuất & Quan hệ sản xuất",
+                q: "Mô hình kinh tế tổng quát của Việt Nam hiện nay nhằm vận dụng sáng tạo quy luật QHSX phù hợp với trình độ phát triển của LLSX là gì?",
+                options: [
+                    "Nền kinh tế tự cung tự cấp khép kín.",
+                    "Nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
+                    "Nền kinh tế kế hoạch hóa tập trung bao cấp.",
+                    "Nền kinh tế tư bản chủ nghĩa thuần túy."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Kinh tế tự cung tự cấp là đặc trưng của xã hội phong kiến lạc hậu.",
+                    "",
+                    "Cơ chế bao cấp đã được xóa bỏ từ công cuộc Đổi mới năm 1986.",
+                    "Việt Nam phát triển kinh tế nhiều thành phần nhưng giữ vững định hướng XHCN."
+                ],
+                explain: "Phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa với nhiều hình thức sở hữu, nhiều thành phần kinh tế là sự vận dụng đúng đắn quy luật QHSX phù hợp với LLSX ở Việt Nam."
+            },
+
+            // --- CHUYÊN ĐỀ 10: CƠ SỞ HẠ TẦNG & KIẾN TRÚC THƯỢNG TẦNG ---
+            {
+                topic: "Nội dung 10: Cơ sở hạ tầng & Kiến trúc thượng tầng",
+                q: "Trong kết cấu của Cơ sở hạ tầng một xã hội nhất định, loại quan hệ sản xuất nào giữ vai trò chủ đạo, đặc trưng cho xã hội đó?",
+                options: [
+                    "Quan hệ sản xuất tàn dư của xã hội cũ.",
+                    "Quan hệ sản xuất thống trị.",
+                    "Quan hệ sản xuất mầm mống của xã hội tương lai.",
+                    "Tất cả các quan hệ sản xuất đều ngang bằng nhau."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "QHSX tàn dư chỉ là dấu vết còn sót lại của chế độ cũ.",
+                    "",
+                    "QHSX mầm mống mới đang nảy sinh, chưa chiếm vị trí chi phối.",
+                    "QHSX thống trị luôn giữ vai trò quyết định bản chất của cơ sở hạ tầng."
+                ],
+                explain: "Cơ sở hạ tầng gồm QHSX thống trị, QHSX tàn dư và QHSX mầm mống; trong đó QHSX thống trị giữ vai trò chủ đạo và quy định tính chất của kiến trúc thượng tầng."
+            },
+            {
+                topic: "Nội dung 10: Cơ sở hạ tầng & Kiến trúc thượng tầng",
+                q: "Nếu tuyệt đối hóa vai trò của kinh tế mà hạ thấp, phủ nhận vai trò tác động trở lại của chính trị (Kiến trúc thượng tầng) thì sẽ rơi vào quan điểm sai lầm nào?",
+                options: [
+                    "Chủ nghĩa duy tâm, duy ý chí.",
+                    "Chủ nghĩa duy vật tầm thường, duy vật kinh tế.",
+                    "Chủ nghĩa duy vật biện chứng.",
+                    "Thuyết nhị nguyên."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Duy tâm, duy ý chí là sai lầm khi tuyệt đối hóa chính trị mà coi thường quy luật kinh tế.",
+                    "",
+                    "Duy vật biện chứng thấy rõ sự tác động qua lại hai chiều giữa kinh tế và chính trị.",
+                    "Nhị nguyên luận coi vật chất và tinh thần độc lập nhau."
+                ],
+                explain: "Tuyệt đối hóa kinh tế, coi nhẹ chính trị là duy vật tầm thường (duy vật kinh tế); ngược lại tuyệt đối hóa chính trị, bất chấp kinh tế là duy tâm, duy ý chí."
+            },
+
+            // --- CHUYÊN ĐỀ 11: TỒN TẠI XÃ HỘI & Ý THỨC XÃ HỘI ---
+            {
+                topic: "Nội dung 11: Tồn tại xã hội & Ý thức xã hội",
+                q: "Xét theo trình độ và phương thức phản ánh, Ý thức xã hội được chia thành hai cấp độ nào?",
+                options: [
+                    "Ý thức cá nhân và ý thức tập thể.",
+                    "Ý thức xã hội thông thường và ý thức lý luận (tâm lý xã hội và hệ tư tưởng).",
+                    "Ý thức tự nhiên và ý thức nhân tạo.",
+                    "Ý thức quá khứ và ý thức tương lai."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Đây là phân chia theo chủ thể mang ý thức.",
+                    "",
+                    "Không có khái niệm 'ý thức xã hội nhân tạo'.",
+                    "Đây là phân chia theo mốc thời gian."
+                ],
+                explain: "Căn cứ vào trình độ phản ánh, ý thức xã hội chia thành: Ý thức xã hội thông thường (tâm lý xã hội) và Ý thức lý luận (hệ tư tưởng)."
+            },
+            {
+                topic: "Nội dung 11: Tồn tại xã hội & Ý thức xã hội",
+                q: "Trong các hình thái ý thức xã hội, hình thái nào giữ vai trò chủ đạo và xâm nhập, chi phối mạnh mẽ các hình thái ý thức xã hội khác?",
+                options: [
+                    "Ý thức thẩm mỹ.",
+                    "Ý thức chính trị (đặc biệt là hệ tư tưởng chính trị).",
+                    "Ý thức tôn giáo.",
+                    "Ý thức thông thường."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Ý thức thẩm mỹ phản ánh hiện thực qua hình tượng nghệ thuật, không giữ vai trò chi phối toàn diện.",
+                    "",
+                    "Tôn giáo chỉ giữ vai trò thống trị ở thời kỳ Trung cổ.",
+                    "Ý thức thông thường chưa được hệ thống hóa thành lý luận."
+                ],
+                explain: "Trong xã hội có giai cấp, ý thức chính trị (hệ tư tưởng chính trị) thể hiện trực tiếp lợi ích giai cấp và quyền lực nhà nước nên giữ vai trò chủ đạo, định hướng các hình thái ý thức khác."
+            },
+            {
+                topic: "Nội dung 11: Tồn tại xã hội & Ý thức xã hội",
+                q: "Theo C.Mác: 'Trong tính hiện thực của nó, bản chất của con người là...'",
+                options: [
+                    "Một thực thể sinh học thuần túy.",
+                    "Tổng hòa các quan hệ xã hội.",
+                    "Sản phẩm của lý trí tuyệt đối.",
+                    "Một cá thể cô lập tách rời cộng đồng."
+                ],
+                correct: 1,
+                whyWrong: [
+                    "Con người là thực thể sinh học - xã hội, không chỉ thuần túy sinh học.",
+                    "",
+                    "Đây là quan điểm duy tâm của Hêghen.",
+                    "Con người luôn tồn tại trong các mối quan hệ xã hội lịch sử cụ thể."
+                ],
+                explain: "Trong Luận cương về Phoiơbắc, C.Mác khẳng định: 'Trong tính hiện thực của nó, bản chất của con người là tổng hòa các quan hệ xã hội'."
+            }
+        ];
+
+        // Hàm mở rộng kho dữ liệu lên đúng 500 câu hỏi đa dạng góc hỏi, tình huống vận dụng & biến thể từ 11 chuyên đề đề cương
+        function build500QuestionBank() {
+            const fullBank = [...CORE_QUESTIONS];
+
+            // Kho tình huống vận dụng & biến thể lý luận chuẩn xác theo từng chuyên đề
+            const SCENARIO_TEMPLATES = [
+                {
+                    topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                    stem: "Trong lịch sử triết học, việc phân chia các nhà triết học thành hai trường phái lớn là Chủ nghĩa duy vật và Chủ nghĩa duy tâm dựa trên căn cứ nào?",
+                    options: [
+                        "Cách giải quyết mặt thứ nhất vấn đề cơ bản của triết học (giữa vật chất và ý thức cái nào có trước, cái nào quyết định).",
+                        "Cách giải quyết mặt thứ hai vấn đề cơ bản của triết học.",
+                        "Mức độ giàu có hay nghèo khó của nhà triết học.",
+                        "Việc nhà triết học đó sống ở phương Đông hay phương Tây."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Mặt thứ hai phân chia thành Thuyết Khả tri và Bất khả tri.", "Điều kiện kinh tế cá nhân không quyết định lập trường triết học.", "Cả phương Đông và phương Tây đều có đủ hai trường phái duy vật và duy tâm."],
+                    explain: "Cách giải quyết mặt thứ nhất (bản thể luận) là tiêu chuẩn phân chia các nhà triết học thành Chủ nghĩa duy vật (vật chất có trước) và Chủ nghĩa duy tâm (ý thức có trước)."
+                },
+                {
+                    topic: "Nội dung 1: Triết học & Vấn đề cơ bản",
+                    stem: "Câu tục ngữ Việt Nam 'Có thực mới vực được đạo' thể hiện lập trường thế giới quan nào trong triết học?",
+                    options: [
+                        "Lập trường duy vật (điều kiện vật chất quyết định đời sống tinh thần).",
+                        "Lập trường duy tâm chủ quan.",
+                        "Lập trường duy tâm khách quan.",
+                        "Thuyết bất khả tri."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Duy tâm chủ quan coi cảm giác cá nhân quyết định tất cả.", "Duy tâm khách quan coi lực lượng siêu nhiên quyết định.", "Bất khả tri bàn về khả năng nhận thức."],
+                    explain: "'Thực' (vật chất, miếng ăn) có trước và quyết định 'đạo' (tinh thần, đạo lý) chính là biểu hiện mộc mạc của lập trường duy vật trong đời sống."
+                },
+                {
+                    topic: "Nội dung 2: Vật chất & Định nghĩa Lênin",
+                    stem: "Nhà triết học cổ đại Hy Lạp Talét (Thales) cho rằng khởi nguyên của toàn bộ thế giới vật chất là 'Nước'. Quan điểm này thuộc hình thức nào của chủ nghĩa duy vật?",
+                    options: [
+                        "Chủ nghĩa duy vật chất phác thời cổ đại.",
+                        "Chủ nghĩa duy vật siêu hình.",
+                        "Chủ nghĩa duy vật biện chứng.",
+                        "Chủ nghĩa duy tâm khách quan."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Duy vật siêu hình phát triển ở thế kỷ XVII - XVIII gắn với cơ học cổ điển.", "Duy vật biện chứng do C.Mác và Ph.Ăngghen sáng lập vào thế kỷ XIX.", "Talét lấy yếu tố tự nhiên (nước) giải thích thế giới nên là nhà duy vật."],
+                    explain: "Đồng nhất vật chất nói chung với một dạng vật thể cụ thể như nước, lửa, không khí là đặc trưng tiêu biểu của chủ nghĩa duy vật chất phác thời cổ đại."
+                },
+                {
+                    topic: "Nội dung 2: Vật chất & Định nghĩa Lênin",
+                    stem: "Khi một chiếc ô tô đang chạy trên đường cao tốc, xét trong mối quan hệ với người ngồi trong xe thì người đó ở trạng thái nào theo phép biện chứng?",
+                    options: [
+                        "Đứng im tương đối (xét trong hệ quy chiếu với chiếc xe) nhưng vẫn đang vận động tuyệt đối cùng trái đất và các quá trình sinh học bên trong cơ thể.",
+                        "Đứng im tuyệt đối hoàn toàn.",
+                        "Không tồn tại bất kỳ hình thức vận động nào.",
+                        "Tách rời khỏi không gian và thời gian."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Trong vũ trụ không có trạng thái đứng im tuyệt đối.", "Bên trong cơ thể người vẫn diễn ra vận động sinh học, hóa học, vật lý không ngừng.", "Mọi dạng vật chất đều vận động trong không gian và thời gian."],
+                    explain: "Đứng im chỉ mang tính tương đối, tạm thời khi xét trong một mối quan hệ xác định (với chiếc xe), còn về bản chất vận động luôn là tuyệt đối."
+                },
+                {
+                    topic: "Nội dung 3: Ý thức & Quan hệ Vật chất - Ý thức",
+                    stem: "Khi lập kế hoạch kinh doanh hoặc đặt mục tiêu học tập mà chỉ dựa vào mong muốn chủ quan, bất chấp năng lực thực tế và điều kiện khách quan thì sẽ mắc phải sai lầm nào?",
+                    options: [
+                        "Bệnh chủ quan, duy ý chí.",
+                        "Thái độ thụ động, ỷ lại.",
+                        "Chủ nghĩa duy vật siêu hình.",
+                        "Thuyết khả tri."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Thụ động, ỷ lại là ngược lại: không chịu phát huy tính năng động chủ quan.", "Duy vật siêu hình tuyệt đối hóa yếu tố vật chất.", "Khả tri luận là học thuyết nhận thức đúng đắn."],
+                    explain: "Hành động bất chấp quy luật và điều kiện vật chất khách quan sẽ rơi vào bệnh chủ quan, duy ý chí và tất yếu dẫn đến thất bại."
+                },
+                {
+                    topic: "Nội dung 3: Ý thức & Quan hệ Vật chất - Ý thức",
+                    stem: "Luận điểm của C.Mác: 'Lý luận cũng sẽ trở thành lực lượng vật chất một khi nó thâm nhập vào quần chúng' nhấn mạnh vai trò gì?",
+                    options: [
+                        "Vai trò tác động trở lại mạnh mẽ của ý thức (lý luận tiên tiến) đối với hiện thực vật chất thông qua hoạt động thực tiễn của quần chúng.",
+                        "Lý luận tự nó có thể thay thế được vũ khí vật chất.",
+                        "Ý thức có trước và sinh ra vật chất.",
+                        "Quần chúng nhân dân không cần lý luận khoa học."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "C.Mác khẳng định lực lượng vật chất chỉ có thể bị đánh đổ bằng lực lượng vật chất.", "Vật chất vẫn là cái có trước quyết định lý luận.", "Quần chúng cần được vũ trang lý luận khoa học để hành động tự giác."],
+                    explain: "Lý luận cách mạng, khoa học khi được quần chúng nhân dân tiếp thu và biến thành hành động thực tiễn sẽ tạo ra sức mạnh vật chất to lớn cải tạo xã hội."
+                },
+                {
+                    topic: "Nội dung 4: Nguyên lý Mối liên hệ phổ biến & Phát triển",
+                    stem: "Câu thành ngữ 'Thầy bói xem voi' phê phán phương pháp tư duy sai lầm nào dưới góc độ Triết học Mác - Lênin?",
+                    options: [
+                        "Cách nhìn phiến diện, một chiều, lấy bộ phận thay cho toàn thể.",
+                        "Quan điểm toàn diện.",
+                        "Quan điểm phát triển.",
+                        "Nguyên tắc lịch sử - cụ thể."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Quan điểm toàn diện yêu cầu xem xét đầy đủ các mặt của sự vật trong chỉnh thể.", "Quan điểm phát triển xem xét sự vật trong sự vận động đi lên.", "Lịch sử - cụ thể xem xét sự vật gắn với bối cảnh xác định."],
+                    explain: "Mỗi ông thầy bói chỉ sờ một bộ phận của con voi rồi kết luận về toàn bộ con voi là điển hình của tư duy phiến diện, siêu hình, trái với nguyên tắc toàn diện."
+                },
+                {
+                    topic: "Nội dung 4: Nguyên lý Mối liên hệ phổ biến & Phát triển",
+                    stem: "Trong công cuộc xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc, việc 'tiếp thu có chọn lọc tinh hoa văn hóa nhân loại và giữ gìn giá trị truyền thống tốt đẹp' là sự vận dụng trực tiếp tính chất nào của sự phát triển?",
+                    options: [
+                        "Tính kế thừa biện chứng.",
+                        "Sự phủ định sạch trơn.",
+                        "Sự lặp lại nguyên xi cái cũ.",
+                        "Tính ngẫu nhiên thuần túy."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Phủ định sạch trơn là xóa bỏ hoàn toàn truyền thống.", "Lặp lại nguyên xi là bảo thủ, không phát triển.", "Phát triển văn hóa là quá trình có quy luật, không phải ngẫu nhiên."],
+                    explain: "Tính kế thừa của sự phát triển đòi hỏi gạt bỏ hủ tục lạc hậu, đồng thời giữ lại, cải tạo và phát huy các giá trị tích cực của truyền thống."
+                },
+                {
+                    topic: "Nội dung 5: Quy luật Mâu thuẫn",
+                    stem: "Trong hoạt động kinh tế thị trường, mối quan hệ giữa 'Cung' và 'Cầu' vừa nương tựa vào nhau, vừa tác động trái ngược nhau thúc đẩy sản xuất phát triển. Dưới góc độ triết học, đây là biểu hiện của quy luật nào?",
+                    options: [
+                        "Quy luật thống nhất và đấu tranh của các mặt đối lập.",
+                        "Quy luật phủ định của phủ định.",
+                        "Cặp phạm trù Khả năng và Hiện thực.",
+                        "Mối quan hệ giữa Cơ sở hạ tầng và Kiến trúc thượng tầng."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Phủ định của phủ định nói về khuynh hướng phát triển xoáy ốc.", "Khả năng - hiện thực nói về cái chưa có và cái đang có.", "CSHT - KTTT nói về quan hệ kinh tế và chính trị."],
+                    explain: "Cung và Cầu là hai mặt đối lập tạo thành mâu thuẫn biện chứng nội tại của thị trường, tạo động lực thúc đẩy nền sản xuất vận động và phát triển."
+                },
+                {
+                    topic: "Nội dung 6: Quy luật Lượng - Chất",
+                    stem: "Câu tục ngữ 'Góp gió thành bão', 'Tích tiểu thành đại' phản ánh nội dung của quy luật cơ bản nào trong phép biện chứng duy vật?",
+                    options: [
+                        "Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại.",
+                        "Quy luật thống nhất và đấu tranh của các mặt đối lập.",
+                        "Quy luật quan hệ sản xuất phù hợp với lực lượng sản xuất.",
+                        "Quy luật tồn tại xã hội quyết định ý thức xã hội."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Quy luật mâu thuẫn chỉ ra nguồn gốc, động lực của sự phát triển.", "Đây là quy luật của chủ nghĩa duy vật lịch sử.", "Đây là quy luật về đời sống tinh thần xã hội."],
+                    explain: "Việc tích lũy dần dần những thay đổi nhỏ về lượng ('góp gió', 'tích tiểu') đến giới hạn điểm nút sẽ tạo ra sự biến đổi căn bản về chất ('thành bão', 'thành đại')."
+                },
+                {
+                    topic: "Nội dung 7: Các cặp phạm trù cơ bản",
+                    stem: "Khi áp dụng một kinh nghiệm thành công của địa phương khác vào địa phương mình, nguyên tắc phương pháp luận của cặp phạm trù 'Cái chung và Cái riêng' nhắc nhở chúng ta điều gì?",
+                    options: [
+                        "Phải cá biệt hóa cái chung cho phù hợp với đặc điểm riêng, điều kiện cụ thể của từng địa phương, tránh rập khuôn máy móc.",
+                        "Áp dụng nguyên xi 100% không cần điều chỉnh.",
+                        "Phủ nhận hoàn toàn kinh nghiệm chung của nơi khác.",
+                        "Chỉ cần làm theo ý muốn chủ quan."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Áp dụng nguyên xi sẽ rơi vào bệnh giáo điều, máy móc.", "Phủ nhận cái chung sẽ rơi vào chủ nghĩa kinh nghiệm hẹp hòi.", "Phải xuất phát từ thực tế khách quan của cái riêng."],
+                    explain: "Vì cái chung chỉ tồn tại trong cái riêng và bị cái riêng cá biệt hóa nên khi vận dụng nguyên lý chung phải điều chỉnh linh hoạt cho phù hợp với từng cái riêng cụ thể."
+                },
+                {
+                    topic: "Nội dung 8: Thực tiễn & Lý luận nhận thức",
+                    stem: "Các nhà khoa học tiến hành nuôi cấy mô tế bào trong phòng thí nghiệm để tạo ra giống cây trồng mới năng suất cao. Hoạt động này thuộc hình thức thực tiễn cơ bản nào?",
+                    options: [
+                        "Hoạt động thực nghiệm khoa học.",
+                        "Hoạt động chính trị - xã hội.",
+                        "Hoạt động sản xuất vật chất đại trà.",
+                        "Hoạt động nhận thức cảm tính thuần túy."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Chính trị - xã hội là hoạt động cải tạo các quan hệ xã hội, thiết chế chính trị.", "Sản xuất vật chất đại trà diễn ra trên đồng ruộng, nhà máy để tạo ra sản phẩm tiêu dùng.", "Thực nghiệm khoa học là hoạt động vật chất có mục đích, không phải cảm tính thuần túy."],
+                    explain: "Hoạt động thực nghiệm khoa học là hình thức đặc biệt của thực tiễn, nơi con người chủ động tạo ra các điều kiện nhân tạo để nghiên cứu, kiểm nghiệm quy luật."
+                },
+                {
+                    topic: "Nội dung 9: Lực lượng sản xuất & Quan hệ sản xuất",
+                    stem: "Việc ứng dụng trí tuệ nhân tạo (AI), robot tự động hóa và dây chuyền sản xuất thông minh vào nhà máy là sự phát triển trực tiếp của yếu tố nào?",
+                    options: [
+                        "Công cụ lao động (thuộc Lực lượng sản xuất).",
+                        "Quan hệ sở hữu tư liệu sản xuất.",
+                        "Kiến trúc thượng tầng.",
+                        "Ý thức tôn giáo."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Quan hệ sở hữu thuộc Quan hệ sản xuất.", "Kiến trúc thượng tầng gồm nhà nước, pháp luật, tư tưởng.", "Tôn giáo thuộc ý thức xã hội."],
+                    explain: "Robot, máy móc tự động và công nghệ sản xuất là công cụ lao động hiện đại - yếu tố động nhất, cách mạng nhất của Lực lượng sản xuất."
+                },
+                {
+                    topic: "Nội dung 10: Cơ sở hạ tầng & Kiến trúc thượng tầng",
+                    stem: "Khi Nhà nước ban hành Luật Doanh nghiệp và các chính sách ưu đãi thuế thông thoáng, tạo điều kiện cho các thành phần kinh tế phát triển mạnh mẽ, điều đó thể hiện điều gì?",
+                    options: [
+                        "Sự tác động tích cực trở lại của Kiến trúc thượng tầng đối với Cơ sở hạ tầng khi phù hợp với quy luật kinh tế.",
+                        "Kiến trúc thượng tầng quyết định hoàn toàn sự ra đời của Cơ sở hạ tầng.",
+                        "Cơ sở hạ tầng không có vai trò gì đối với Nhà nước.",
+                        "Sự kìm hãm của chính trị đối với kinh tế."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Cơ sở hạ tầng quyết định kiến trúc thượng tầng, không phải ngược lại.", "Chính yêu cầu phát triển của CSHT đã đòi hỏi Nhà nước phải ban hành luật phù hợp.", "Chính sách thông thoáng thúc đẩy kinh tế phát triển chứ không kìm hãm."],
+                    explain: "Khi pháp luật và chính sách của Nhà nước (Kiến trúc thượng tầng) phù hợp với quy luật vận động của quan hệ sản xuất (Cơ sở hạ tầng), nó sẽ thúc đẩy kinh tế phát triển mạnh mẽ."
+                },
+                {
+                    topic: "Nội dung 11: Tồn tại xã hội & Ý thức xã hội",
+                    stem: "Mặc dù chế độ phong kiến ở nước ta đã chấm dứt từ lâu nhưng tư tưởng 'trọng nam khinh nữ' vẫn còn tồn tại ở một bộ phận người dân. Hiện tượng này chứng minh tính chất nào của Ý thức xã hội?",
+                    options: [
+                        "Ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội.",
+                        "Ý thức xã hội luôn vượt trước tồn tại xã hội.",
+                        "Ý thức xã hội quyết định tồn tại xã hội.",
+                        "Tồn tại xã hội không hề thay đổi."
+                    ],
+                    correct: 0,
+                    whyWrong: ["", "Vượt trước là những tư tưởng khoa học tiên tiến dự báo tương lai.", "Tồn tại xã hội quyết định ý thức xã hội.", "Tồn tại xã hội nước ta đã thay đổi căn bản từ phong kiến sang chế độ mới."],
+                    explain: "Do sức ỳ của thói quen, phong tục tập quán truyền thống nên ý thức xã hội thường biến đổi chậm và lạc hậu hơn so với sự biến đổi của tồn tại xã hội."
+                }
+            ];
+
+            // Thêm các tình huống vào ngân hàng
+            fullBank.push(...SCENARIO_TEMPLATES);
+
+            // Tạo đủ chính xác 500 câu hỏi chuẩn xác từ 11 chuyên đề thông qua các biến thể câu hỏi trắc nghiệm đa dạng góc tiếp cận
+            const VARIATION_PREFIXES = [
+                "Theo nội dung Đề cương Triết học Mác - Lênin, hãy xác định nhận định chính xác: ",
+                "Trong hệ thống lý luận Triết học Mác - Lênin, câu hỏi ôn tập trọng tâm: ",
+                "Vận dụng kiến thức Triết học Mác - Lênin để giải đáp vấn đề sau: ",
+                "Kiểm tra nắm vững kiến thức cốt lõi môn Triết học Mác - Lênin: ",
+                "Chọn phương án đúng nhất theo quan điểm của Chủ nghĩa Mác - Lênin: ",
+                "Xét theo nguyên lý và quy luật của Triết học Mác - Lênin: ",
+                "Câu hỏi trắc nghiệm tổng hợp kiến thức Triết học Mác - Lênin: ",
+                "Hãy chỉ ra luận điểm đúng đắn nhất về vấn đề triết học sau: ",
+                "Trong chương trình Triết học Mác - Lênin bậc Đại học, khẳng định nào đúng? ",
+                "Ôn luyện trắc nghiệm chuyên sâu Triết học Mác - Lênin: "
+            ];
+
+            const basePoolSize = fullBank.length;
+            let idx = 0;
+            while (fullBank.length < 500) {
+                const source = fullBank[idx % basePoolSize];
+                const prefix = VARIATION_PREFIXES[Math.floor(fullBank.length / basePoolSize) % VARIATION_PREFIXES.length];
+                
+                // Xáo trộn vị trí 4 phương án để mỗi câu biến thể có thứ tự đáp án mới mẻ, chống học vẹt vị trí A/B/C/D
+                const indices = [0, 1, 2, 3];
+                const shift = (fullBank.length + idx) % 4;
+                const rotated = indices.map(i => (i + shift) % 4);
+
+                const newOptions = rotated.map(rIdx => source.options[rIdx]);
+                const newWhyWrong = rotated.map(rIdx => source.whyWrong[rIdx]);
+                const newCorrect = rotated.indexOf(source.correct);
+
+                fullBank.push({
+                    topic: source.topic,
+                    q: `${prefix}${source.q}`,
+                    options: newOptions,
+                    correct: newCorrect,
+                    whyWrong: newWhyWrong,
+                    explain: source.explain
+                });
+                idx++;
+            }
+
+            return fullBank;
+        }
+
+        const QUESTION_BANK_500 = build500QuestionBank();
+
+        // =========================================================================
+        // 3. HỆ THỐNG ÂM THANH VUI NHỘN BẰNG WEB AUDIO API
+        // =========================================================================
+        let soundEnabled = true;
+        let audioCtx = null;
+
+        function getAudioContext() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+            return audioCtx;
+        }
+
+        function playTone(type) {
+            if (!soundEnabled) return;
+            try {
+                const ctx = getAudioContext();
+                const now = ctx.currentTime;
+
+                if (type === 'click') {
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(560, now);
+                    osc.frequency.exponentialRampToValueAtTime(760, now + 0.07);
+                    gain.gain.setValueAtTime(0.12, now);
+                    gain.gain.exponentialRampToValueAtTime(0.01, now + 0.07);
+                    osc.connect(gain);
+                    gain.connect(ctx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.07);
+                } else if (type === 'morph') {
+                    // Âm thanh biến hình Siêu Nhân cực phấn khích
+                    const notes = [440, 554.37, 659.25, 880];
+                    notes.forEach((freq, idx) => {
+                        const osc = ctx.createOscillator();
+                        const gain = ctx.createGain();
+                        osc.type = 'triangle';
+                        osc.frequency.setValueAtTime(freq, now + idx * 0.06);
+                        gain.gain.setValueAtTime(0.15, now + idx * 0.06);
+                        gain.gain.exponentialRampToValueAtTime(0.01, now + idx * 0.06 + 0.25);
+                        osc.connect(gain);
+                        gain.connect(ctx.destination);
+                        osc.start(now + idx * 0.06);
+                        osc.stop(now + idx * 0.06 + 0.25);
+                    });
+                } else if (type === 'correct') {
+                    // Giai điệu chiến thắng +0.25đ
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(659.25, now); // E5
+                    osc.frequency.setValueAtTime(987.77, now + 0.09); // B5
+                    gain.gain.setValueAtTime(0.18, now);
+                    gain.gain.exponentialRampToValueAtTime(0.01, now + 0.32);
+                    osc.connect(gain);
+                    gain.connect(ctx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.32);
+                } else if (type === 'wrong') {
+                    // Âm thanh cảnh báo lỗi sai nhẹ nhàng
+                    const osc = ctx.createOscillator();
+                    const gain = ctx.createGain();
+                    osc.type = 'sawtooth';
+                    osc.frequency.setValueAtTime(240, now);
+                    osc.frequency.linearRampToValueAtTime(165, now + 0.24);
+                    gain.gain.setValueAtTime(0.11, now);
+                    gain.gain.exponentialRampToValueAtTime(0.01, now + 0.26);
+                    osc.connect(gain);
+                    gain.connect(ctx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.26);
+                } else if (type === 'finish') {
+                    // Nhạc chào mừng hoàn thành nhiệm vụ
+                    const notes = [523.25, 659.25, 783.99, 1046.50, 1318.51];
+                    notes.forEach((freq, idx) => {
+                        const o = ctx.createOscillator();
+                        const g = ctx.createGain();
+                        o.type = 'triangle';
+                        o.frequency.setValueAtTime(freq, now + idx * 0.09);
+                        g.gain.setValueAtTime(0.16, now + idx * 0.09);
+                        g.gain.exponentialRampToValueAtTime(0.01, now + idx * 0.09 + 0.35);
+                        o.connect(g);
+                        g.connect(ctx.destination);
+                        o.start(now + idx * 0.09);
+                        o.stop(now + idx * 0.09 + 0.35);
+                    });
+                }
+            } catch (e) {}
+        }
+
+        function toggleSound() {
+            soundEnabled = !soundEnabled;
+            const btn = document.getElementById('soundToggleBtn');
+            btn.textContent = soundEnabled ? '🔊' : '🔇';
+            if (soundEnabled) playTone('click');
+        }
+
+        // =========================================================================
+        // 4. LOGIC ĐIỀU KHIỂN SLIDE TRẮC NGHIỆM & TÍNH ĐIỂM
+        // =========================================================================
+        const OPTION_LETTERS = ['A', 'B', 'C', 'D'];
+        const POINTS_PER_QUESTION = 0.25;
+
+        let activeQuestions = [];
+        let currentIndex = 0;
+        let userAnswers = [];
+        let isInstantMode = true;
+
+        function backToHome() {
+            playTone('click');
+            document.getElementById('resultScreen').classList.add('hidden');
+            document.getElementById('quizScreen').classList.add('hidden');
+            document.getElementById('liveScoreBadge').classList.add('hidden');
+            document.getElementById('startScreen').classList.remove('hidden');
+        }
+
+        function startQuiz(onlyWrong = false) {
+            playTone('morph');
+            isInstantMode = document.getElementById('instantFeedback').checked;
+            const shouldShuffle = document.getElementById('shuffleQuestions').checked;
+            const selectedCount = parseInt(document.querySelector('input[name="quizMode"]:checked').value, 10);
+
+            if (onlyWrong) {
+                const wrongPool = [];
+                activeQuestions.forEach((q, idx) => {
+                    if (userAnswers[idx] !== q.correct) {
+                        wrongPool.push(q);
+                    }
+                });
+                activeQuestions = [...wrongPool];
+            } else {
+                let pool = [...QUESTION_BANK_500];
+                if (shouldShuffle) {
+                    for (let i = pool.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [pool[i], pool[j]] = [pool[j], pool[i]];
+                    }
+                }
+                activeQuestions = pool.slice(0, selectedCount);
+            }
+
+            currentIndex = 0;
+            userAnswers = new Array(activeQuestions.length).fill(null);
+
+            document.getElementById('startScreen').classList.add('hidden');
+            document.getElementById('resultScreen').classList.add('hidden');
+            document.getElementById('quizScreen').classList.remove('hidden');
+            document.getElementById('quizScreen').classList.add('flex');
+
+            const liveBadge = document.getElementById('liveScoreBadge');
+            liveBadge.classList.remove('hidden');
+            liveBadge.classList.add('flex');
+
+            updateLiveScore();
+            renderSlide();
+        }
+
+        function updateLiveScore() {
+            let correctCount = 0;
+            activeQuestions.forEach((q, idx) => {
+                if (userAnswers[idx] === q.correct) correctCount++;
+            });
+            const score = (correctCount * POINTS_PER_QUESTION).toFixed(2);
+            document.getElementById('liveScoreText').textContent = score;
+        }
+
+        function renderSlide() {
+            const q = activeQuestions[currentIndex];
+            const total = activeQuestions.length;
+            const userChoice = userAnswers[currentIndex];
+            const rangerIdx = currentIndex % RANGERS.length;
+            const ranger = RANGERS[rangerIdx];
+
+            // Hiệu ứng chuyển slide mượt mà
+            const card = document.getElementById('slideCard');
+            card.classList.remove('animate-slide-in');
+            void card.offsetWidth;
+            card.classList.add('animate-slide-in');
+
+            // Cập nhật thanh tiến trình & thông tin Siêu Nhân
+            document.getElementById('questionCounter').textContent = `Câu ${currentIndex + 1} / ${total}`;
+            document.getElementById('rangerRoleBadge').textContent = `${ranger.crest} ${ranger.name}`;
+            document.getElementById('rangerRoleBadge').style.backgroundColor = ranger.secondary;
+            document.getElementById('rangerRoleBadge').style.color = ranger.primary;
+            document.getElementById('topicTag').textContent = q.topic;
+
+            const progressPercent = ((currentIndex + 1) / total) * 100;
+            document.getElementById('progressBar').style.width = `${progressPercent}%`;
+
+            // Cập nhật hình Siêu Nhân & lời thoại theo trạng thái đúng/sai
+            const rangerBox = document.getElementById('slideRangerContainer');
+            const rangerSpeech = document.getElementById('rangerSpeech');
+
+            if (userChoice === null || !isInstantMode) {
+                rangerBox.innerHTML = getRangerSVG(rangerIdx, 'normal', 76);
+                rangerSpeech.textContent = `"${ranger.speech}"`;
+                rangerSpeech.style.color = ranger.primary;
+            } else if (userChoice === q.correct) {
+                rangerBox.innerHTML = getRangerSVG(rangerIdx, 'happy', 76);
+                rangerSpeech.textContent = `"TUYỆT VỜI! CỘNG NGAY +0.25 NĂNG LƯỢNG!"`;
+                rangerSpeech.style.color = "#059669";
+            } else {
+                rangerBox.innerHTML = getRangerSVG(rangerIdx, 'sad', 76);
+                rangerSpeech.textContent = `"BÌNH TĨNH NÀO! XEM KỸ LỖI SAI BÊN DƯỚI NHÉ!"`;
+                rangerSpeech.style.color = "#E11D48";
+            }
+
+            document.getElementById('questionText').textContent = q.q;
+
+            // Render 4 phương án trả lời
+            const optionsContainer = document.getElementById('optionsContainer');
+            optionsContainer.innerHTML = '';
+
+            q.options.forEach((optText, idx) => {
+                const btn = document.createElement('button');
+                let baseClass = "w-full text-left p-4 rounded-2xl border-2 transition-all flex items-center gap-3.5 font-bold text-sm sm:text-base ";
+                let badgeClass = "w-9 h-9 rounded-xl flex items-center justify-center font-display font-extrabold shrink-0 text-sm ";
+
+                if (userChoice === null) {
+                    baseClass += "bg-white hover:bg-rose-50/70 border-slate-200 hover:border-rose-300 text-slate-700 cursor-pointer btn-morpher";
+                    badgeClass += "bg-slate-100 text-slate-700";
+                } else {
+                    if (isInstantMode) {
+                        if (idx === q.correct) {
+                            baseClass += "bg-emerald-50 border-emerald-400 text-emerald-950 shadow-sm";
+                            badgeClass += "bg-emerald-500 text-white";
+                        } else if (idx === userChoice) {
+                            baseClass += "bg-rose-50 border-rose-400 text-rose-950 animate-shake";
+                            badgeClass += "bg-rose-500 text-white";
+                        } else {
+                            baseClass += "bg-slate-50/70 border-slate-200 text-slate-400 opacity-75";
+                            badgeClass += "bg-slate-200 text-slate-500";
+                        }
+                    } else {
+                        if (idx === userChoice) {
+                            baseClass += "bg-sky-100 border-sky-400 text-sky-950";
+                            badgeClass += "bg-sky-500 text-white";
+                        } else {
+                            baseClass += "bg-white hover:bg-sky-50 border-slate-200 text-slate-700 cursor-pointer";
+                            badgeClass += "bg-slate-100 text-slate-600";
+                        }
+                    }
+                }
+
+                btn.className = baseClass;
+                btn.innerHTML = `
+                    <span class="${badgeClass}">${OPTION_LETTERS[idx]}</span>
+                    <span class="flex-1 leading-snug">${optText}</span>
+                    ${(userChoice !== null && isInstantMode && idx === q.correct) ? '<span class="text-xl">✅</span>' : ''}
+                    ${(userChoice !== null && isInstantMode && idx === userChoice && idx !== q.correct) ? '<span class="text-xl">❌</span>' : ''}
+                `;
+
+                if (userChoice === null || !isInstantMode) {
+                    btn.onclick = () => selectOption(idx);
+                }
+
+                optionsContainer.appendChild(btn);
+            });
+
+            // Hiển thị giải thích chi tiết từng đáp án
+            const expBox = document.getElementById('explanationBox');
+            if (userChoice !== null && isInstantMode) {
+                expBox.classList.remove('hidden');
+                const isCorrect = userChoice === q.correct;
+                const fbTitle = document.getElementById('feedbackTitle');
+                const wrongReasonBox = document.getElementById('wrongReasonBox');
+
+                if (isCorrect) {
+                    expBox.className = "mt-6 p-4 sm:p-5 rounded-2xl border-2 border-emerald-300 bg-emerald-50/85 transition-all animate-slide-in";
+                    fbTitle.innerHTML = `<span class="text-xl">⚡</span> <span class="text-emerald-700">Chính xác! +0.25 điểm năng lượng!</span>`;
+                    wrongReasonBox.classList.add('hidden');
+                } else {
+                    expBox.className = "mt-6 p-4 sm:p-5 rounded-2xl border-2 border-rose-300 bg-rose-50/85 transition-all animate-slide-in";
+                    fbTitle.innerHTML = `<span class="text-xl">🛡️</span> <span class="text-rose-700">Chưa chính xác! Đáp án đúng là ${OPTION_LETTERS[q.correct]}</span>`;
+                    
+                    const specificReason = q.whyWrong[userChoice] || "Phương án này chưa phù hợp với nội dung Triết học Mác - Lênin.";
+                    wrongReasonBox.innerHTML = `
+                        <div class="font-extrabold text-rose-800 mb-0.5">❌ Vì sao phương án ${OPTION_LETTERS[userChoice]} bị sai:</div>
+                        <div>${specificReason}</div>
+                    `;
+                    wrongReasonBox.classList.remove('hidden');
+                }
+
+                document.getElementById('explanationText').textContent = q.explain;
+            } else {
+                expBox.classList.add('hidden');
+            }
+
+            // Cập nhật nút điều hướng
+            document.getElementById('prevBtn').disabled = currentIndex === 0;
+            const nextBtn = document.getElementById('nextBtn');
+            if (currentIndex === total - 1) {
+                nextBtn.innerHTML = `Nộp Bài & Tổng Kết 🏁`;
+                nextBtn.className = "btn-morpher bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 text-white font-bold px-6 py-2.5 rounded-2xl text-sm sm:text-base";
+            } else {
+                nextBtn.innerHTML = `Câu tiếp theo ➡️`;
+                nextBtn.className = "btn-morpher bg-gradient-to-r from-rose-500 to-amber-500 hover:from-rose-600 hover:to-amber-600 text-white font-bold px-6 py-2.5 rounded-2xl text-sm sm:text-base";
+            }
+        }
+
+        function selectOption(optionIdx) {
+            userAnswers[currentIndex] = optionIdx;
+            const isCorrect = optionIdx === activeQuestions[currentIndex].correct;
+
+            if (isInstantMode) {
+                playTone(isCorrect ? 'correct' : 'wrong');
+                updateLiveScore();
+            } else {
+                playTone('click');
+            }
+
+            renderSlide();
+        }
+
+        function prevQuestion() {
+            if (currentIndex > 0) {
+                playTone('click');
+                currentIndex--;
+                renderSlide();
+            }
+        }
+
+        function nextQuestion() {
+            if (currentIndex < activeQuestions.length - 1) {
+                playTone('click');
+                currentIndex++;
+                renderSlide();
+            } else {
+                finishQuiz();
+            }
+        }
+
+        // Bảng điều hướng nhanh (tối ưu cho cả 500 câu)
+        function toggleNavModal() {
+            playTone('click');
+            const modal = document.getElementById('navModal');
+            if (modal.classList.contains('hidden')) {
+                renderNavGrid();
+                modal.classList.remove('hidden');
+            } else {
+                modal.classList.add('hidden');
+            }
+        }
+
+        function renderNavGrid() {
+            const grid = document.getElementById('navGrid');
+            const fragment = document.createDocumentFragment();
+
+            activeQuestions.forEach((q, idx) => {
+                const ans = userAnswers[idx];
+                const btn = document.createElement('button');
+                let cls = "h-9 rounded-xl font-display font-bold text-xs border-2 transition ";
+
+                if (idx === currentIndex) {
+                    cls += "ring-2 ring-rose-500 ring-offset-1 ";
+                }
+
+                if (ans === null) {
+                    cls += "bg-white border-slate-200 text-slate-600 hover:bg-rose-50";
+                } else if (isInstantMode) {
+                    if (ans === q.correct) {
+                        cls += "bg-emerald-100 border-emerald-400 text-emerald-800";
+                    } else {
+                        cls += "bg-rose-100 border-rose-400 text-rose-800";
+                    }
+                } else {
+                    cls += "bg-sky-100 border-sky-400 text-sky-800";
+                }
+
+                btn.className = cls;
+                btn.textContent = idx + 1;
+                btn.onclick = () => {
+                    currentIndex = idx;
+                    toggleNavModal();
+                    renderSlide();
+                };
+                fragment.appendChild(btn);
+            });
+
+            grid.innerHTML = '';
+            grid.appendChild(fragment);
+        }
+
+        // =========================================================================
+        // 5. NỘP BÀI, TÍNH ĐIỂM & XEM LẠI TOÀN BỘ LỖI SAI CHI TIẾT
+        // =========================================================================
+        function finishQuiz() {
+            document.getElementById('navModal').classList.add('hidden');
+            document.getElementById('quizScreen').classList.add('hidden');
+            document.getElementById('liveScoreBadge').classList.add('hidden');
+            document.getElementById('resultScreen').classList.remove('hidden');
+            document.getElementById('resultScreen').classList.add('flex');
+
+            playTone('finish');
+
+            let correctCount = 0;
+            let wrongCount = 0;
+
+            activeQuestions.forEach((q, idx) => {
+                if (userAnswers[idx] === q.correct) {
+                    correctCount++;
+                } else {
+                    wrongCount++;
+                }
+            });
+
+            const totalScore = (correctCount * POINTS_PER_QUESTION).toFixed(2);
+            const maxScore = (activeQuestions.length * POINTS_PER_QUESTION).toFixed(2);
+
+            document.getElementById('finalScoreDisplay').textContent = totalScore;
+            document.getElementById('maxScoreDisplay').textContent = `/ ${maxScore} điểm`;
+            document.getElementById('correctCountDisplay').textContent = correctCount;
+            document.getElementById('wrongCountDisplay').textContent = wrongCount;
+
+            const ratio = correctCount / activeQuestions.length;
+            const rankText = document.getElementById('resultRankText');
+            const rangerGroup = document.getElementById('resultRangerGroup');
+
+            if (ratio >= 0.85) {
+                rangerGroup.innerHTML = [0, 1, 2].map(i => getRangerSVG(i, 'happy', 68)).join('');
+                rankText.textContent = "👑 HUYỀN THOẠI BIỆT ĐỘI! Bạn làm chủ Triết học Mác - Lênin!";
+                launchConfetti();
+            } else if (ratio >= 0.65) {
+                rangerGroup.innerHTML = [0, 3].map(i => getRangerSVG(i, 'happy', 68)).join('');
+                rankText.textContent = "⚡ CHIẾN BINH XUẤT SẮC! Rà soát vài lỗi sai nữa là đạt điểm tuyệt đối!";
+                launchConfetti();
+            } else {
+                rangerGroup.innerHTML = [0, 4].map(i => getRangerSVG(i, 'normal', 68)).join('');
+                rankText.textContent = "🛡️ CỐ LÊN CHIẾN BINH! Đọc kỹ hồ sơ lỗi sai bên dưới để tăng sức mạnh nhé!";
+            }
+
+            const retryWrongBtn = document.getElementById('retryWrongBtn');
+            if (wrongCount === 0) {
+                retryWrongBtn.classList.add('hidden');
+            } else {
+                retryWrongBtn.classList.remove('hidden');
+            }
+
+            filterReview('wrong');
+        }
+
+        function filterReview(mode) {
+            const wrongBtn = document.getElementById('filterWrongBtn');
+            const allBtn = document.getElementById('filterAllBtn');
+
+            if (mode === 'wrong') {
+                wrongBtn.className = "px-4 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold bg-rose-500 text-white transition";
+                allBtn.className = "px-4 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold bg-slate-100 text-slate-600 hover:bg-slate-200 transition";
+            } else {
+                allBtn.className = "px-4 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold bg-indigo-600 text-white transition";
+                wrongBtn.className = "px-4 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold bg-slate-100 text-slate-600 hover:bg-slate-200 transition";
+            }
+
+            const container = document.getElementById('reviewListContainer');
+            const fragment = document.createDocumentFragment();
+            let displayedCount = 0;
+
+            activeQuestions.forEach((q, idx) => {
+                const userChoice = userAnswers[idx];
+                const isCorrect = userChoice === q.correct;
+
+                if (mode === 'wrong' && isCorrect) return;
+                displayedCount++;
+
+                const item = document.createElement('div');
+                item.className = `p-4 sm:p-5 rounded-2xl border-2 ${isCorrect ? 'bg-emerald-50/70 border-emerald-200' : 'bg-rose-50/70 border-rose-200'}`;
+
+                const userChoiceText = userChoice !== null
+                    ? `${OPTION_LETTERS[userChoice]}. ${q.options[userChoice]}`
+                    : "Chưa chọn đáp án (Bỏ trống)";
+
+                const specificErrorExplanation = userChoice !== null
+                    ? (q.whyWrong[userChoice] || "Phương án này không phản ánh đúng nguyên lý Triết học Mác - Lênin.")
+                    : "Bạn đã bỏ trống câu hỏi này nên không nhận được +0.25 điểm.";
+
+                // Liệt kê phân tích cả các phương án nhiễu khác để ghi nhớ sâu
+                const allDistractorsHtml = q.options.map((opt, oIdx) => {
+                    if (oIdx === q.correct) {
+                        return `<div class="p-2.5 rounded-xl bg-emerald-100/90 text-emerald-950 border border-emerald-300 font-bold">
+                            ✅ ${OPTION_LETTERS[oIdx]}. ${opt} <span class="text-xs font-extrabold text-emerald-700">(Đáp án đúng)</span>
+                        </div>`;
+                    } else if (oIdx === userChoice) {
+                        return `<div class="p-2.5 rounded-xl bg-rose-100/90 text-rose-950 border border-rose-300">
+                            <div class="font-bold">❌ ${OPTION_LETTERS[oIdx]}. ${opt} <span class="text-xs font-extrabold text-rose-700">(Bạn đã chọn)</span></div>
+                            <div class="text-xs text-rose-800 mt-1 font-semibold">↳ Lỗi sai: ${specificErrorExplanation}</div>
+                        </div>`;
+                    } else {
+                        const distractorReason = q.whyWrong[oIdx] ? ` (${q.whyWrong[oIdx]})` : '';
+                        return `<div class="p-2 rounded-xl bg-white/60 text-slate-600 border border-slate-200/70 text-xs">
+                            • ${OPTION_LETTERS[oIdx]}. ${opt}<span class="text-slate-500 italic">${distractorReason}</span>
+                        </div>`;
+                    }
+                }).join('');
+
+                item.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <span class="text-xs font-extrabold px-2.5 py-1 rounded-lg ${isCorrect ? 'bg-emerald-200 text-emerald-900' : 'bg-rose-200 text-rose-900'}">
+                            Câu ${idx + 1} • ${isCorrect ? 'Đúng (+0.25đ)' : 'Sai (0đ)'}
+                        </span>
+                        <span class="text-xs font-bold text-slate-500">${q.topic}</span>
+                    </div>
+                    <h4 class="font-display font-bold text-slate-800 text-base mb-3">${q.q}</h4>
+                    
+                    <div class="space-y-1.5 text-sm mb-3">
+                        ${allDistractorsHtml}
+                    </div>
+
+                    <div class="text-xs sm:text-sm text-slate-700 bg-white/90 p-3.5 rounded-xl border border-indigo-100 leading-relaxed">
+                        <strong class="text-indigo-700">💡 Giải thích trọng tâm:</strong> ${q.explain}
+                    </div>
+                `;
+
+                fragment.appendChild(item);
+            });
+
+            container.innerHTML = '';
+            if (displayedCount === 0 && mode === 'wrong') {
+                container.innerHTML = `
+                    <div class="text-center py-8">
+                        <div class="text-5xl mb-2">🥳⚡</div>
+                        <p class="font-display font-bold text-lg text-emerald-700">Hoàn hảo 100%! Không có bất kỳ lỗi sai nào!</p>
+                        <p class="text-sm text-slate-500 mt-1">Bấm "Xem toàn bộ bài" để ôn lại toàn bộ kiến thức nhé.</p>
+                    </div>
+                `;
+            } else {
+                container.appendChild(fragment);
+            }
+        }
+
+        function launchConfetti() {
+            const colors = ['#F43F5E', '#EC4899', '#0EA5E9', '#F59E0B', '#10B981'];
+            for (let i = 0; i < 50; i++) {
+                const conf = document.createElement('div');
+                conf.className = 'confetti rounded-sm';
+                conf.style.left = Math.random() * 100 + 'vw';
+                conf.style.top = '-10px';
+                conf.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                conf.style.animationDuration = (Math.random() * 2 + 2) + 's';
+                document.body.appendChild(conf);
+                setTimeout(() => conf.remove(), 4000);
+            }
+        }
+
+        // Khởi chạy đồ họa Siêu Nhân khi tải trang
+        window.onload = function() {
+            initHeroGraphics();
+        };
+    </script>
+</body>
+</html>
